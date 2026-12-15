@@ -1,6 +1,6 @@
 ---
 title: Metropolitan University
-summary: Studied game development at Metropolitan University in Serbia from 2023-10, won the Game Challenge with Hopeless (free tuition) and quit during the second year without a degree.
+summary: Studied game development at Metropolitan University in Serbia from 2023-10 on free tuition won with Hopeless in the final year of high school, switched to online studies for the second year and quit during it without a degree.
 status: abandoned
 started: 2023-10
 ended:
@@ -32,9 +32,10 @@ tags:
 ## Overview
 
 My university ([metropolitan.ac.rs](https://metropolitan.ac.rs)), where I studied game development from 2023-10.
-Game development was part of the coursework, with homework projects sent by email as zip files. I won the Game
-Challenge with [[Hopeless]], which earned me free tuition (a scholarship). I switched to online studies for year 2 and
-quit during the second year, so I left without a degree.
+Game development was part of the coursework, with homework projects sent by email as zip files. In my final year of
+high school I won the Game Challenge with [[Hopeless]], which earned me free tuition (a scholarship). Towards the end
+of the first year I gave up the free in-person studies to switch to online studies for year 2, then quit during the
+second year, so I left without a degree.
 
 ## What I made there
 
