@@ -2,9 +2,10 @@
 title: Unity Game Jam Mentoring
 summary: Helper and mentor at a 2-day Unity game jam (hackathon) for middle-school students organised by Metropolitan University, mostly debugging.
 status: finished
-started:
+started: 2023-12-16
 ended:
-date_source: unknown
+date_source: memory
+duration: ~2 days
 team: Metropolitan University
 role: helper and mentor
 stack:
@@ -22,7 +23,7 @@ tags:
 
 ## Overview
 
-A 2-day hackathon where middle-school students made games in [[Unity]], organised at [[Metropolitan University]]. I was a
+A 2-day hackathon, starting on the evening of 16 December 2023, where middle-school students made games in [[Unity]], organised at [[Metropolitan University]]. I was a
 helper and mentor.
 
 ## What I did
@@ -37,5 +38,3 @@ We helped a lot over the two days.
 ## Notes
 
 I stayed up both days with no sleep and little food, after a headache on day one. It was peak.
-
-<!-- TODO: date of the event -->
