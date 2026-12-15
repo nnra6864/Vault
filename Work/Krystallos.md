@@ -9,6 +9,7 @@ ended:
 date_source: commits
 duration: ~3 weeks
 team: solo
+ai_assisted: true
 languages:
   - Lua
   - Zig
@@ -21,6 +22,7 @@ metrics:
 related:
   - "[[Kosm]]"
   - "[[Ricerland]]"
+  - "[[Ricer]]"
 tags:
   - work/project
   - dev/lang/lua
@@ -32,7 +34,7 @@ tags:
 
 ## Overview
 
-Krystallos (*κρύσταλλος*, ice) is the main theme for [[Kosm]], hosted in the `ktisigonos` organization across three repositories: `krystallos`, `krystallos_base`, and `krystallos_zig`.
+Krystallos (*κρύσταλλος*, ice) is the main theme for [[Kosm]], hosted in the `ktisigonos` organization across three repositories: `krystallos`, `krystallos_base`, and `krystallos_zig`. The code was agentically engineered; I designed the palette entirely. It comes from my Kyanos theme for [[Ricer]], which was itself a variation of my Frost theme.
 
 ## What I built
 

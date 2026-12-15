@@ -55,4 +55,4 @@ who was lazy. There is no itch.io page.
 
 I was basically hard carrying.
 
-<!-- TODO: what EvilGen3301 and Trowee worked on -->
+Per the commit history, EvilGen3301 committed a few Krita texture files (background clouds, fans, jump pads, buttons) and Trowee added three stone sprites. The code was mine.

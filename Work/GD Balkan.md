@@ -33,7 +33,7 @@ Geometry Dash. I put a lot of work into them.
   a timelapse and a showcase
 - Possibly also another tutorial, maybe on installing texture packs (not sure)
 
-<!-- TODO: how many videos and when -->
+I remember about two videos, possibly more.
 
 ## Outcome
 

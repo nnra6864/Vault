@@ -14,7 +14,7 @@ links:
 metrics:
   favourites: 56
 related:
-  - "[[Essencia]]"
+  - "[[PvZ Remake]]"
 tags:
   - work/project
   - gamedev/unity
@@ -26,7 +26,7 @@ tags:
 ## Overview
 
 A free shader on the Unity Asset Store, published under the publisher name "nnra". It produces a glowing, neon fill
-effect. It came out of [[Essencia]].
+effect. It came out of [[PvZ Remake|Essencia]].
 
 ## Technical highlights
 

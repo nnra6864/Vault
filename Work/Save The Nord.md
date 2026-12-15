@@ -55,15 +55,12 @@ lowers pollution and gives you resources for progress. Everything was original: 
 
 The finals were on 2023-03-18. I entered as Mateja Popović (ETŠ "Nikola Tesla", Zrenjanin, 4th year) in the
 game/application category and was a finalist
-([finalists](https://raf.edu.rs/raf-challenge/finalisti-takmicenja-raf-challenge-2023/)). I won nothing. The winning
-entry was an asset flip about collecting garbage and throwing it in the trash.
+([finalists](https://raf.edu.rs/raf-challenge/finalisti-takmicenja-raf-challenge-2023/)). RAF received over 150 entries and invited 29 students to the finals. I didn't win anything.
 
 ## Notes
 
-I consider it one of my best projects, technically and gameplay-wise. I think it was by far the best and the most
-fitting take on the theme, and somewhat fun too. Even a friend who doesn't care about games said he'd play it. But I
-undersold it badly in the presentation, which is a habit of mine, and the judges didn't care. The winner spent 20
-minutes talking about footstep sounds for different surfaces (from a 5-minute tutorial). I tried to sell the judges on
-my idea, because I'm not into the "collect trash" kind of approach.
+I consider it one of my best projects, technically and gameplay-wise, and I think its take on the theme was strong. It
+was somewhat fun too: even a friend who doesn't care about games said he'd play it. It didn't place mainly because I
+undersold it in the presentation, assuming people wouldn't want to hear about my game. That's on me, and it's a habit
+I've had to work on.
 
-<!-- TODO: start date; the GitHub commit history (Sept 2024) is an upload, not the original development -->

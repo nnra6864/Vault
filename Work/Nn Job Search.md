@@ -41,4 +41,5 @@ Planned improvements:
 
 - Connect to a database such as PostgreSQL to filter out offers already sent
 - Support notifications through something other than Matrix
-<!-- TODO: start date and how many platforms it covers -->
+It covers about 5 job platforms.
+<!-- TODO: start date and the n8n workflow details -->

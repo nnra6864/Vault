@@ -19,7 +19,7 @@ related:
   - "[[Save The Nord]]"
   - "[[Video Editing]]"
   - "[[The Escape]]"
-  - "[[Essencia]]"
+  - "[[PvZ Remake]]"
   - "[[Concert Recording]]"
 tags:
   - work/experience
@@ -42,6 +42,6 @@ The entries where it is part of the work: [[Nordic Tiles]], [[Skyward Software]]
 
 - The [[NnStdios]] logo ([[NnStdios Logo]])
 - A fridge model for [[The Escape]]
-- An animated plant for [[Essencia]]
+- An animated plant for [[PvZ Remake|Essencia]]
 - Models for other people: small props for a Roblox game (a football, beds, their logo on a few things, some
   texturing), and a photorealistic chest (the project is kept, never published)
