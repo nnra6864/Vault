@@ -1,9 +1,8 @@
 ---
 created: 2026-11-06 11:32
 tags:
-  - note
-  - guide
-  - tip
+  - type/guide
+  - type/tip
 aliases:
 ---
 

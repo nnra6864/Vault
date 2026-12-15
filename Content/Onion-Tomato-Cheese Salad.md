@@ -1,9 +1,9 @@
 ---
 created: 2025-12-12 06:16:08
 tags:
-  - note
-  - recipe
-  - salad
+  - type/note
+  - food/recipe
+  - food/salad
   - food
 ---
 

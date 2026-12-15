@@ -1,10 +1,10 @@
 ---
 created: 2026-04-02 14:37
 tags:
-  - note
+  - type/note
   - plant
-  - medicine
-  - topical_analgesic
+  - health/medicine
+  - health/medicinal/topical-analgesic
 aliases:
   - Kantarion
 ---

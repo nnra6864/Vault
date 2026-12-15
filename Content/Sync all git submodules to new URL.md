@@ -1,9 +1,8 @@
 ---
 created: 2026-08-18 08:02
 tags:
-  - note
-  - git
-  - tip
+  - devops/git
+  - type/tip
 aliases:
 ---
 If you have a repo with many submodules registered under `git.nnstdios.xyz`, you can easily update them all to `git.nnstdios.com` with 1 command.

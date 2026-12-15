@@ -1,10 +1,10 @@
 ---
 created: 2025-12-12 05:19:32
 tags:
-  - note
-  - 3d
+  - type/note
+  - media/3d
   - asset
-  - gamedev
+  - dev/gamedev
 ---
 
 # [3D Assets One](https://3dassets.one/)

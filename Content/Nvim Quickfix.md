@@ -1,9 +1,8 @@
 ---
 created: 2026-05-11 06:10
 tags:
-  - note
-  - tip
-  - nvim
+  - type/tip
+  - dev/editor/neovim
 aliases:
 ---
 [[Nvim]] Quickfix List is an insanely useful tool that allows you to easily view/execute operations on a selection of files.

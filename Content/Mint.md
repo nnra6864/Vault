@@ -1,12 +1,12 @@
 ---
 created: 2026-04-02 14:22
 tags:
-  - note
+  - type/note
   - plant
-  - medicine
-  - analgesic
-  - antispasmodic
-  - topical_analgesic
+  - health/medicine
+  - health/medicinal/analgesic
+  - health/medicinal/antispasmodic
+  - health/medicinal/topical-analgesic
 aliases:
   - Menta
 ---

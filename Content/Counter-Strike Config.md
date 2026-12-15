@@ -1,7 +1,7 @@
 ---
 created: 2025-12-12 05:24:17
 tags:
-  - note
+  - type/note
   - config
   - game/cs
   - game

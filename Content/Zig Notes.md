@@ -1,9 +1,8 @@
 ---
 created: 2026-06-09 12:09
 tags:
-  - note
-  - tip
-  - dev/programming
+  - type/tip
+  - dev
 aliases:
 ---
 ## For loop

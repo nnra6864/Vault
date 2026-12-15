@@ -1,11 +1,11 @@
-# Tag system (proposal, vault-wide)
+# Tag system (vault-wide)
 
 Rules: lowercase, `-` between words (no `_`), hierarchical with `/`, singular nouns.
 Searching a parent tag (`dev`) also finds every child (`dev/lang/zig`).
 Nest B under A only if everything tagged B is also A; when a note is also about something else, add a second tag.
 
-## Note type (replaces `note`, which is on 318 files and carries no meaning)
-type/note · type/todo · type/journal · type/guide · type/tip · type/idea · type/spec · type/question · type/list
+## Note type (one per note; `type/note` only when no other type fits)
+type/note · type/todo · type/journal · type/guide · type/tip · type/idea · type/spec · type/question · type/list · type/quote
 
 ## Work kind (only on Work entries, exactly one)
 work/project · work/contribution · work/experience · work/job · work/client · work/media · work/teaching · work/idea
@@ -41,3 +41,8 @@ zig→dev/lang/zig · unity→dev/gamedev/unity · 3d/blender→media/3d · 2d�
 container/podman/docker→devops/container · dev/server/dev/hosting→devops/homelab · git→devops/git
 nvim→dev/editor/neovim · gd→game/gd · lethal_company→game/lethal-company · 3d_print→making/3d-print
 christianity→religion/christianity · metropolitan/university→university/metropolitan
+question→type/question · quote→type/quote · buy_list→type/list · gamedev→dev/gamedev · physics→dev/gamedev/physics
+ai→dev/ai · filesystem→devops/storage · pipewire/pulseaudio→linux/audio · nvidia→linux/nvidia · music→media/music · mod→game/mod
+recipe/sauce/salad/smoothie/drink/sweetener/kfc→food/* · medicine→health/medicine · analgesic, anesthetic, … and medicinal/*→health/medicinal/*
+
+Applied with `.work-build/scripts/retag.py` (2026-12-15).

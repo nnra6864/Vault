@@ -1,10 +1,10 @@
 ---
 created: 2026-04-02 14:15
 tags:
-  - note
+  - type/note
   - plant
-  - medicine
-  - analgesic
+  - health/medicine
+  - health/medicinal/analgesic
 aliases:
   - Vrba
 ---

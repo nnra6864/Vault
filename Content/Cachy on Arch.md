@@ -1,10 +1,9 @@
 ---
 created: 2026-02-20T19:27:00
 tags:
-  - note
-  - tip
+  - type/tip
   - linux
-  - guide
+  - type/guide
 aliases:
 ---
 ## Cachy Repositories

@@ -1,10 +1,10 @@
 ---
 created: 2026-04-02 14:41
 tags:
-  - note
+  - type/note
   - plant
-  - medicine
-  - counter-irritant
+  - health/medicine
+  - health/medicinal/counter-irritant
 aliases:
 ---
 ## Chronic joint pain and [[Arthritis]]

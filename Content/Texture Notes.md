@@ -1,15 +1,13 @@
 ---
 created: 2025-12-12 05:44:36
 tags:
-  - note
-  - journal
-  - 3d
-  - 2d
+  - type/journal
+  - media/3d
+  - media/2d
   - asset
-  - blender
-  - gamedev
-  - tip
-  - unity
+  - dev/gamedev
+  - type/tip
+  - dev/gamedev/unity
 ---
 ## General
 

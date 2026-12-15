@@ -1,17 +1,17 @@
 ---
 created: 2026-04-30 07:31
 tags:
-  - note
+  - type/note
   - plant
-  - sweetener
+  - food/sweetener
   - homesteading
-  - medicinal/hypoglycemic
-  - medicinal/hypotensive
-  - medicinal/anti-cariogenic
-  - medicinal/anti-microbial
-  - medicinal/anti-bacterial
-  - medicinal/antioxidant
-  - medicinal/anti-inflammatory
+  - health/medicinal/hypoglycemic
+  - health/medicinal/hypotensive
+  - health/medicinal/anti-cariogenic
+  - health/medicinal/anti-microbial
+  - health/medicinal/anti-bacterial
+  - health/medicinal/antioxidant
+  - health/medicinal/anti-inflammatory
 aliases:
   - Stevia
   - stevia

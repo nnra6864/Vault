@@ -1,7 +1,7 @@
 ---
 created: 2026-06-13 03:08
 tags:
-  - note
+  - type/note
   - religion/christianity
 aliases:
 ---

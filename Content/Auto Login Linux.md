@@ -1,8 +1,7 @@
 ---
 created: 2026-01-02 12:09:25
 tags:
-  - note
-  - tip
+  - type/tip
   - linux
   - config
 ---

@@ -1,10 +1,9 @@
 ---
 created: 2026-10-28 01:16
 tags:
-  - note
-  - gamedev
-  - tip
-  - physics
+  - dev/gamedev
+  - type/tip
+  - dev/gamedev/physics
 aliases:
 ---
 These are some cool ways ragdolls can be improved.

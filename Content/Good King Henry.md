@@ -1,7 +1,7 @@
 ---
 created: 2026-01-07 17:35:11
 tags:
-  - note
+  - type/note
   - food
   - homesteading
   - plant

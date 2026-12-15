@@ -1,11 +1,9 @@
 ---
 created: 2026-06-05 15:10
 tags:
-  - note
-  - guide
-  - tip
-  - podman
-  - container
+  - type/guide
+  - type/tip
+  - devops/container
 aliases:
 ---
 ## What causes it

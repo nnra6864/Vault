@@ -1,9 +1,8 @@
 ---
 created: 2026-03-28 01:31
 tags:
-  - note
-  - tip
-  - code
+  - type/tip
+  - dev
   - config
 aliases:
 ---

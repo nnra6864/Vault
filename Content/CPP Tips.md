@@ -1,9 +1,9 @@
 ---
 created: 2026-08-16 08:29
 tags:
-  - note
-  - dev/programming
-  - dev/cpp
+  - type/note
+  - dev
+  - dev/lang/cpp
 aliases:
 ---
 `std::move()` can be used to assign a value without copying the heap memory.

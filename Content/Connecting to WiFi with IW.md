@@ -1,9 +1,8 @@
 ---
 created: 2025-12-31 12:10:25
 tags:
-  - note
   - linux
-  - tip
+  - type/tip
 ---
 1. Unblock the wifi device(not always necessary but can prevent issues with no network devices found):
 ```

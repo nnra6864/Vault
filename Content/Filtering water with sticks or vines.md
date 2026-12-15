@@ -1,8 +1,7 @@
 ---
 created: 2025-12-25 16:51:34
 tags:
-  - note
-  - tip
+  - type/tip
   - survival
 ---
 Filtering water can easily be done by using freshly cut vines or sticks.

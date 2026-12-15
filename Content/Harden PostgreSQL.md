@@ -1,11 +1,9 @@
 ---
 created: 2026-05-09 05:25
 tags:
-  - note
-  - tip
-  - guide
-  - dev/server
-  - dev/hosting
+  - type/tip
+  - type/guide
+  - devops/homelab
   - dev/database
 aliases:
 ---

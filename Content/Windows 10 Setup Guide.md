@@ -1,11 +1,10 @@
 ---
 created: 2025-12-12 06:29:01
 tags:
-  - note
   - windows
   - config
   - browser
-  - tip
+  - type/tip
   - plugin
 ---
 # THIS SHOULD REALLY NOT BE USED

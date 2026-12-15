@@ -1,11 +1,9 @@
 ---
 created: 2026-05-07 19:17
 tags:
-  - note
-  - tip
-  - dev/server
-  - dev/hosting
-  - ai
+  - type/tip
+  - devops/homelab
+  - dev/ai
 aliases:
 ---
 This usually happens when you put [[Open WebUI]] behind a reverse proxy such as [[Angie]]/[[NGINX]].

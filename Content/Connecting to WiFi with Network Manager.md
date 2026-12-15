@@ -1,9 +1,8 @@
 ---
 created: 2025-12-31 13:57:47
 tags:
-  - note
   - linux
-  - tip
+  - type/tip
 ---
 To list networks:
 ```

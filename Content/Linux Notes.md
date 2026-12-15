@@ -1,9 +1,8 @@
 ---
 created: 2025-12-12 06:09:03
 tags:
-  - note
   - linux
-  - tip
+  - type/tip
   - config
 ---
 ## Allow apps to use as much memory as needed

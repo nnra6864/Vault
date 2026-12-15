@@ -1,12 +1,10 @@
 ---
 created: 2026-09-09 07:28
 tags:
-  - note
-  - guide
-  - tip
-  - pipewire
-  - pulseaudio
-  - audio
+  - type/guide
+  - type/tip
+  - linux/audio
+  - media/audio
   - config
 aliases:
 ---

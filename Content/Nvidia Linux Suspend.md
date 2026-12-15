@@ -1,10 +1,9 @@
 ---
 created: 2026-02-23T09:49:00
 tags:
-  - note
-  - tip
+  - type/tip
   - linux
-  - nvidia
+  - linux/nvidia
 aliases:
 ---
 1. Activate needed services

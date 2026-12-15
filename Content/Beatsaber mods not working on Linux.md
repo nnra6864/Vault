@@ -1,8 +1,7 @@
 ---
 created: 2025-12-27 08:21:23
 tags:
-  - note
-  - tip
+  - type/tip
   - linux
   - game
 ---

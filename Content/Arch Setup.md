@@ -1,7 +1,7 @@
 ---
 created: 2025-12-31 15:23:35
 tags:
-  - note
+  - type/note
   - linux
   - config
 ---

@@ -1,8 +1,7 @@
 ---
 created: 2026-05-09 19:03
 tags:
-  - note
-  - tip
+  - type/tip
 aliases:
 ---
 ## Steam

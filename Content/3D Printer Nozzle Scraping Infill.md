@@ -1,10 +1,9 @@
 ---
 created: 2026-06-13 16:36
 tags:
-  - note
-  - tip
-  - guide
-  - 3d_print
+  - type/tip
+  - type/guide
+  - making/3d-print
 aliases:
 ---
 This is almost certainly caused by a somewhat hidden, enabled by default, [[Orca Slicer]] setting.

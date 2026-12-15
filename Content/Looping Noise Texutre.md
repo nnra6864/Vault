@@ -1,11 +1,10 @@
 ---
 created: 2026-07-30 00:18
 tags:
-  - note
-  - tip
-  - gamedev
-  - 3d
-  - 2d
+  - type/tip
+  - dev/gamedev
+  - media/3d
+  - media/2d
 aliases:
 ---
 Looping noise textures can be insanely useful when working on animations, especially baked ones, to achieve a seamless, infinite animation.

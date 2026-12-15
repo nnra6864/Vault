@@ -1,12 +1,11 @@
 ---
 created: 2026-05-13 12:58
 tags:
-  - note
   - linux
   - config
-  - tip
-  - guide
-  - nvidia
+  - type/tip
+  - type/guide
+  - linux/nvidia
 aliases:
 ---
 

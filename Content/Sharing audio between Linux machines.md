@@ -1,11 +1,10 @@
 ---
 created: 2026-01-26 11:19:50
 tags:
-  - note
   - linux
-  - guide
-  - tip
-  - audio
+  - type/guide
+  - type/tip
+  - media/audio
 ---
 Make sure you have your audio server correctly setup on both server and client:
 ```sh

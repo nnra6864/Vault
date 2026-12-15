@@ -1,10 +1,8 @@
 ---
 created: 2026-05-08 21:24
 tags:
-  - note
-  - guide
-  - dev/server
-  - dev/hosting
+  - type/guide
+  - devops/homelab
 aliases:
 ---
 [DAVX5](https://www.davx5.com/) is an excellent tool for syncing contacts, calendars and tasks.

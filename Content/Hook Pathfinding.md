@@ -1,9 +1,8 @@
 ---
 created: 2026-06-07 01:18
 tags:
-  - note
-  - tip
-  - gamedev
+  - type/tip
+  - dev/gamedev
 aliases:
 ---
 Pretty cool [[Pathfinding]] concept I randomly encountered whilst watching [this video](https://www.youtube.com/watch?v=H29dADzyuQo).

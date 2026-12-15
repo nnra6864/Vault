@@ -1,13 +1,13 @@
 ---
 created: 2026-04-02 14:28
 tags:
-  - note
+  - type/note
   - plant
-  - medicine
-  - topical_analgesic
-  - anesthetic
-  - hemostatic
-  - analgesic
+  - health/medicine
+  - health/medicinal/topical-analgesic
+  - health/medicinal/anesthetic
+  - health/medicinal/hemostatic
+  - health/medicinal/analgesic
 aliases:
   - Hajducka Trava
   - Soldier's Herb

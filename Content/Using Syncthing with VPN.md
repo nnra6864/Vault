@@ -1,9 +1,8 @@
 ---
 created: 2026-01-02 17:39:58
 tags:
-  - note
-  - journal
-  - dev/hosting
+  - type/journal
+  - devops/homelab
   - config
 ---
 Making [[Syncthing]] available no matter where you are is surprisingly easy with [[Netbird]], [[Tailscale]](or any other [[VPN]]).

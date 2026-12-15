@@ -1,11 +1,10 @@
 ---
 created: 2026-05-15 14:09
 tags:
-  - note
-  - tip
-  - guide
+  - type/tip
+  - type/guide
   - linux
-  - container
+  - devops/container
   - config
 aliases:
 ---

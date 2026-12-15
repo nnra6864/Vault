@@ -1,11 +1,9 @@
 ---
 created: 2026-03-24T15:42:00
 tags:
-  - note
-  - tip
-  - container
-  - podman
-  - dev/hosting
+  - type/tip
+  - devops/container
+  - devops/homelab
 aliases:
 ---
 ## Updating

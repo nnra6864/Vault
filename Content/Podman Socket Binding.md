@@ -1,13 +1,10 @@
 ---
 created: 2026-05-01 10:26
 tags:
-  - note
-  - guide
-  - tip
-  - container
-  - podman
-  - dev/server
-  - dev/hosting
+  - type/guide
+  - type/tip
+  - devops/container
+  - devops/homelab
 aliases:
   - PINP
   - Podman In Podman

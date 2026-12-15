@@ -1,8 +1,7 @@
 ---
 created: 2026-01-06 12:42:39
 tags:
-  - note
-  - journal
+  - type/journal
 ---
 1. Make sure git-lfs is installed
 	```

@@ -1,11 +1,11 @@
 ---
 title: Unity Game Jam Mentoring
-summary: Helper and mentor at an overnight (~25 hour) Unity game jam (hackathon) for middle-school students organised by Metropolitan University, mostly debugging.
+summary: Helper and mentor at an overnight (~30 hour) Unity game jam (hackathon) for middle-school students organised by Metropolitan University, mostly debugging.
 status: finished
 started: 2023-12-16
 ended: 2023-12-17
 date_source: memory
-duration: ~25 hours
+duration: ~30 hours (including prep and wrap-up)
 team: Metropolitan University
 role: helper and mentor
 stack:

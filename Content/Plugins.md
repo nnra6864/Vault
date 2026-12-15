@@ -1,7 +1,7 @@
 ---
 created: 2026-02-20T22:49:00
 tags:
-  - note
+  - type/note
   - plugin
 aliases:
 ---

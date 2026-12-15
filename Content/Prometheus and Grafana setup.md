@@ -1,13 +1,10 @@
 ---
 created: 2026-01-12 15:45:15
 tags:
-  - note
-  - podman
-  - docker
-  - dev/server
+  - devops/container
+  - devops/homelab
   - linux
-  - container
-  - guide
+  - type/guide
 ---
 ## Introduction
 
