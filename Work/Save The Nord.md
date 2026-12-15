@@ -2,7 +2,7 @@
 title: Save The Nord
 summary: Unity game about progressing technologically without destroying nature, made for the RAF Challenge 2023, where I was a finalist.
 status: finished
-started:
+started: 2023-02
 ended: 2023-03-18
 date_source: memory
 duration: ~1 month

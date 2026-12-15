@@ -92,4 +92,3 @@ In active development.
 agon is fully agentically engineered: AI wrote the code under my direction. My work is the design, direction and
 review of the result, as with [[Ousia]] and [[Kosm]].
 
-<!-- TODO: screenshots or videos -->
