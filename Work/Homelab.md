@@ -92,7 +92,7 @@ Read on 2026-12-15:
 - [[SearXNG]] (+ Valkey), [[omnisearch]], Miniflux
 - [[declarative-ddns]]
 - Game servers: counter-strike-NnCompetitive ([[Counter-Strike Servers]]), nn-survival, the Minecraft server ([[NnSurvival]])
-- Sites and apps: nnstdios, 3dprintsrbija, zakazivanje, cenoskop, eds
+- Sites: the [[NnStdios]] website
 
 ## Technical highlights
 
