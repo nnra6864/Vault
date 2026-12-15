@@ -40,9 +40,9 @@ quit during the second year, so I left without a degree.
 
 - Games: [[Hopeless]] (Game Challenge winner), [[Space Conqueror]] (finals) and [[Potential]], the third and final one
 - Class apps: [[Students]], [[Narudzbina]] and [[Poliklinika]]
-- Teaching: [[Metropolitan Unity Workshop]] (a C# basics and Unity presentation; nobody showed up) and [[MET Unity Tutorials]]
+- Teaching: [[Metropolitan Unity Workshop]] (a [[C#]] basics and [[Unity]] presentation; nobody showed up) and [[MET Unity Tutorials]]
   (recorded but never published, because I left before they were)
-- Helper and mentor at the university's 2-day Unity game jam for middle-school students ([[Unity Game Jam Mentoring]])
+- Helper and mentor at the university's 2-day [[Unity]] [[game jam]] for middle-school students ([[Unity Game Jam Mentoring]])
 - A 90-second unlisted video for a Programiranje test, uploaded 2022-03-24
 
 ## Notes from courses
@@ -52,5 +52,5 @@ NT110 (communication: elements, barriers, verbal and non-verbal communication, c
 
 ## Notes
 
-I was unhappy with the studies, so I switched to online and then quit. Helping at the game jam was peak, even though I
+I was unhappy with the studies, so I switched to online and then quit. Helping at the [[game jam]] was peak, even though I
 stayed up both days with no sleep and little food.

@@ -24,7 +24,7 @@ Freelance work on Fiverr selling [[Geometry Dash]] services. It lasted about 4 y
 
 ## What I built
 
-- Many Geometry Dash showcases in 4K 60FPS, plus edits
+- Many [[Geometry Dash]] showcases in 4K 60FPS, plus edits
 - Beat countless levels for clients (completions)
 - Verified many levels
 - Some of the work is on my own channel as streams or uploads, some on clients' channels, most notably

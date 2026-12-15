@@ -20,15 +20,15 @@ tags:
 
 ## Overview
 
-A loopable Nord-themed 3D background animation made in Blender.
+A loopable [[Nord]]-themed 3D background animation made in [[Blender]].
 
 ## What I built
 
-- Modeled and rendered a looping tile animation in Blender using the Nord color palette.
+- Modeled and rendered a looping tile animation in [[Blender]] using the [[Nord]] color palette.
 
 ## Outcome
 
-Published on YouTube.
+Published on [[YouTube]].
 
 ## Notes
 

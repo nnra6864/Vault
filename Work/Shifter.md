@@ -30,13 +30,13 @@ tags:
 
 ## Overview
 
-A Python transitioning utility designed to pair with [[Ricer]].
+A [[Python]] transitioning utility designed to pair with [[Ricer]].
 
 ## What I built
 
-- Background Python script that waits for a `SIGUSR1` signal (`kill -SIGUSR1 $pid`) to trigger a screen transition
-- Shell integration example in Fish
+- Background [[Python]] script that waits for a `SIGUSR1` signal (`kill -SIGUSR1 $pid`) to trigger a screen transition
+- Shell integration example in [[Fish]]
 
 ## Outcome
 
-Published on GitHub with a showcase video on YouTube.
+Published on [[GitHub]] with a showcase video on [[YouTube]].

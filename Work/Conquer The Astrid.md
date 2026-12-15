@@ -30,7 +30,7 @@ tags:
 
 ## Overview
 
-A continuation of [[Save The Nord]], made in collaboration with my friend Kubanana. It was dropped quickly.
+A continuation of [[Save The Nord]], made in collaboration with my friend [[Kubanana]]. It was dropped quickly.
 
 ## What I built
 
@@ -41,5 +41,5 @@ A continuation of [[Save The Nord]], made in collaboration with my friend Kubana
 
 ## Outcome
 
-A private repo was started on 2023-09-02 (one commit each), and the main repo under NnStdios has 15 commits from
+A private repo was started on 2023-09-02 (one commit each), and the main repo under [[NnStdios]] has 15 commits from
 2024-05-06 to 2024-05-10, after which work stopped.

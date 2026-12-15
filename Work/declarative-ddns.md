@@ -37,7 +37,7 @@ tags:
 
 ## Overview
 
-A single-file Python 3.11+ tool with no external dependencies that syncs [Spaceship.com](https://www.spaceship.com) DNS records from a single TOML configuration file, updating any `address = "auto"` record to follow the current public IP.
+A single-file [[Python]] 3.11+ tool with no external dependencies that syncs [Spaceship.com](https://www.spaceship.com) DNS records from a single TOML configuration file, updating any `address = "auto"` record to follow the current public IP.
 
 ## What I built
 
@@ -47,8 +47,8 @@ A single-file Python 3.11+ tool with no external dependencies that syncs [Spaces
 
 ## Technical highlights
 
-- Zero-dependency Python 3.11+ single-file script
-- Only touches `(type, name)` pairs declared in the config, leaving unmentioned pairs and Spaceship's non-custom records untouched
+- Zero-dependency [[Python]] 3.11+ single-file script
+- Only touches `(type, name)` pairs declared in the config, leaving unmentioned pairs and [[Spaceship]]'s non-custom records untouched
 
 ## Outcome
 
@@ -56,8 +56,8 @@ Finished and used to keep dynamic ISP IP records up to date automatically.
 
 ## AI use
 
-Built with two prompts to Claude Sonnet 5.5 Medium from my idea and specification, for personal use.
+Built with two prompts to [[Claude]] Sonnet 5.5 Medium from my idea and specification, for personal use.
 
 ## Notes
 
-My ISP started changing my dynamic IP every 2–3 days, so I got fed up with it and prompted Claude to code my idea. It went great, and I no longer have to worry about updating Spaceship DNS records.
+My ISP started changing my dynamic IP every 2–3 days, so I got fed up with it and prompted [[Claude]] to code my idea. It went great, and I no longer have to worry about updating Spaceship DNS records.

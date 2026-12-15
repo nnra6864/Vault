@@ -43,11 +43,11 @@ challenging maze. The message is to stop wasting time and use your potential.
 
 ## What I built
 
-- The game in Unity, its soundtrack (FL Studio) and the trailer and artwork (Photoshop, Premiere Pro)
+- The game in [[Unity]], its soundtrack ([[FL Studio]]) and the trailer and artwork ([[Photoshop]], [[Premiere Pro]])
 
 ## Outcome
 
-Published on itch.io with a YouTube trailer.
+Published on [[itch.io]] with a [[YouTube]] trailer.
 
 ## Notes
 

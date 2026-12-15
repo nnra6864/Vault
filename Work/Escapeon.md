@@ -23,6 +23,6 @@ tags:
 
 ## Overview
 
-A Unity test project in a private repository described only as "Escape". I wanted to remake *Doors* from Roblox, but I
+A [[Unity]] test project in a private repository described only as "Escape". I wanted to remake *Doors* from [[Roblox]], but I
 never got that far. It has simple movement plus a few mechanics and ideas. It is not the same project as [[The Escape]].
 Thirteen commits between 2024-09-26 and 2025-06-14, now abandoned.

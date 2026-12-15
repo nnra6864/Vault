@@ -25,12 +25,12 @@ tags:
 
 ## Overview
 
-Second CS:GO edit made using [skeet.cc](https://www.skeet.cc) / [gamesense.pub](https://www.gamesense.pub). Lighton wrote a script that set `m_yaw` to a very high value, combined with the Skeet ragebot to hit shots while spinning.
+Second [[CS:GO]] edit made using [skeet.cc](https://www.skeet.cc) / [gamesense.pub](https://www.gamesense.pub). Lighton wrote a script that set `m_yaw` to a very high value, combined with the [[Skeet]] ragebot to hit shots while spinning.
 
 ## What I built
 
-Edited the clips in Premiere Pro and made the thumbnail in Photoshop.
+Edited the clips in [[Premiere Pro]] and made the thumbnail in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and Odysee.

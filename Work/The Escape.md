@@ -23,9 +23,9 @@ tags:
 
 ## Overview
 
-A concept with my friend Kalu for a *Granny*-style horror game. It never became a project. The engine would have been
-Unity. All that exists is a fridge model made in [[Blender]] and a planned house layout in an Excalidraw drawing, which
-is now in my old GitHub vault repo (private,
+A concept with my friend [[Kalu]] for a *Granny*-style horror game. It never became a project. The engine would have been
+[[Unity]]. All that exists is a fridge model made in [[Blender]] and a planned house layout in an [[Excalidraw]] drawing, which
+is now in my old [[GitHub]] vault repo (private,
 [The Escape House Drawing](https://github.com/nnra6864/Obsidian/blob/main/Projects/Current/The%20Escape%20House%20Drawing.md)).
 
 The layout shows a kitchen, living room and master bedroom, stairs up and down, doors, locked doors, hiding spots,

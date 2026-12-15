@@ -25,12 +25,12 @@ tags:
 
 ## Overview
 
-Third CS:GO edit made using skeet.cc / gamesense.pub.
+Third [[CS:GO]] edit made using skeet.cc / gamesense.pub.
 
 ## What I built
 
-Edited in Premiere Pro with clips recorded in CS:GO using Skeet, and thumbnail made in Photoshop.
+Edited in [[Premiere Pro]] with clips recorded in [[CS:GO]] using [[Skeet]], and thumbnail made in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and Odysee.

@@ -31,11 +31,11 @@ tags:
 
 ## Overview
 
-A C# rewrite of [[Ricer]] built because I was more familiar with C# than Python. It included a custom configuration language, tokenizer, and AST parser.
+A [[C#]] rewrite of [[Ricer]] built because I was more familiar with C# than [[Python]]. It included a custom configuration language, tokenizer, and AST parser.
 
 ## What I built
 
-- Custom configuration language, tokenizer, and AST parser in C#
+- Custom configuration language, tokenizer, and AST parser in [[C#]]
 - Design notes for inline find-and-replace operations (`Ricer.Find(...)`) and flow control to simplify templates
 
 ## Outcome

@@ -28,13 +28,13 @@ tags:
 
 ## Overview
 
-A multiplayer "friend-slop" game made in Unity under [[NnStdios]] together with eldrejko, between 2026-09-04 and
-2026-09-12 (by commit dates). The repository is private and exists only on Forgejo. It is not being actively worked on.
+A multiplayer "friend-slop" game made in [[Unity]] under [[NnStdios]] together with [[eldrejko]], between 2026-09-04 and
+2026-09-12 (by commit dates). The repository is private and exists only on [[Forgejo]]. It is not being actively worked on.
 
 ## What I built
 
 - Designed the game
-- 9 of the 67 commits (eldrejko made 58)
+- 9 of the 67 commits ([[eldrejko]] made 58)
 
 ## AI use
 

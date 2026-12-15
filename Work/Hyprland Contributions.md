@@ -38,7 +38,7 @@ tags:
 
 ## Overview
 
-Contributions to [Hyprland](https://hyprland.org), the dynamic tiling Wayland compositor, and the rest of the
+Contributions to [Hyprland](https://hyprland.org), the dynamic tiling [[Wayland]] compositor, and the rest of the
 hyprwm ecosystem. They grew out of daily use and community support work ([[Hyprland Support]]).
 
 ## Pull requests
@@ -71,5 +71,5 @@ hyprwm ecosystem. They grew out of daily use and community support work ([[Hyprl
 
 ## Outcome
 
-Serbian localization across Hyprland and three companion apps, a build tooling change in core, and kept
+Serbian localization across [[Hyprland]] and three companion apps, a build tooling change in core, and kept
 the official plugins and docs in step with Window Rules V3 and other breaking API changes.

@@ -38,11 +38,11 @@ tags:
 
 ## Overview
 
-An early Unity prototype attempting to recreate my favorite [[Counter-Strike]] 1.6 gamemode, Zombie Plague, with improved gameplay, graphics and balancing.
+An early [[Unity]] prototype attempting to recreate my favorite [[Counter-Strike]] 1.6 gamemode, Zombie Plague, with improved gameplay, graphics and balancing.
 
 ## What I built
 
-- Built an early Unity prototype in C# with 3D assets in [[Blender]], UI in Figma/Photoshop, and a Survivor music track in FL Studio
+- Built an early [[Unity]] prototype in [[C#]] with 3D assets in [[Blender]], UI in [[Figma]]/[[Photoshop]], and a Survivor music track in [[FL Studio]]
 
 ## Outcome
 

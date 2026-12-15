@@ -36,17 +36,17 @@ tags:
 
 ## Overview
 
-A Unity game described in its repository as "a simple Dune remake". It is published on itch.io.
+A [[Unity]] game described in its repository as "a simple Dune remake". It is published on [[itch.io]].
 
 ## What I built
 
 - Procedural 2D shape generation for the terrain
 - Visual effects and particles
-- Music in FL Studio and models in Blender
+- Music in [[FL Studio]] and models in [[Blender]]
 
 ## Outcome
 
-Finished and released on itch.io. I used it for one of my university finals ([[Metropolitan University]]).
+Finished and released on [[itch.io]]. I used it for one of my university finals ([[Metropolitan University]]).
 
 ## Notes
 

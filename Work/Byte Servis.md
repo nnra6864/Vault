@@ -30,8 +30,8 @@ A PC repair shop started with the author's brother and a friend. Although the bu
 
 ## What I built
 
-- Hand-written PostgreSQL schema (~1 week of work) covering users (abstracting customers and employees), devices (type, brand, model, serial number), orders, services, payments/tips, discounts, and contact preferences
-- Order and service status history tables, an audit log tracking who made changes, and SQL views for lookups such as profit
+- Hand-written [[Postgres|PostgreSQL]] schema (~1 week of work) covering users (abstracting customers and employees), devices (type, brand, model, serial number), orders, services, payments/tips, discounts, and contact preferences
+- Order and service status history tables, an audit log tracking who made changes, and [[SQL]] views for lookups such as profit
 - Data validation constraints (`CHECK`, `UNIQUE`) and JSONB-based service type detail templates
 - Completed and documented several PC repairs
 

@@ -26,11 +26,11 @@ tags:
 
 ## Overview
 
-An abandoned attempt to create a CS:GO 3D fragmovie edit inside Unreal Engine 4 and 5.
+An abandoned attempt to create a [[CS:GO]] 3D fragmovie edit inside [[Unreal Engine]] 4 and 5.
 
 ## What I built
 
-- Imported CS:GO maps, models and replays into Unreal Engine 4 and 5 via Blender
+- Imported [[CS:GO]] maps, models and replays into [[Unreal Engine]] 4 and 5 via [[Blender]]
 - Recreated second mid on Inferno and tested heavy weather effects on B site
 - Attempted a water simulation for a bucket before dropping the project
 

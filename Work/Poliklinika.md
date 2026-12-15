@@ -36,9 +36,9 @@ One of my first Windows Forms applications, built in 2022 as a final assignment 
 
 ## What I built
 
-- C# Windows Forms desktop application for interacting with a hospital staff database.
+- [[C#]] Windows Forms desktop application for interacting with a hospital staff database.
 - Companion website hosted at poliklinika.netlify.app.
 
 ## Outcome
 
-Completed as the 3rd-year final assignment, demonstrated in a May 2022 video, and later uploaded to GitHub in 2024.
+Completed as the 3rd-year final assignment, demonstrated in a May 2022 video, and later uploaded to [[GitHub]] in 2024.

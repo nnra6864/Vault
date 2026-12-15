@@ -27,7 +27,7 @@ tags:
 
 ## Overview
 
-A channel my brother and I started to showcase other creators' Geometry Dash levels in 8K 60FPS. The channel
+A channel my brother and I started to showcase other creators' [[Geometry Dash]] levels in 8K 60FPS. The channel
 description advertised my [[Fiverr]] for showcase requests.
 
 ## What I built

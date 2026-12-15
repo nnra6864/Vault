@@ -31,18 +31,18 @@ tags:
 
 ## Overview
 
-A small Windows desktop app in C# that changes the default system font (Segoe UI) to any installed font.
+A small [[Windows]] desktop app in [[C#]] that changes the default system font (Segoe UI) to any installed font.
 
 ## What I built
 
-- Dropdown to select any installed font and apply it across Windows
+- Dropdown to select any installed font and apply it across [[Windows]]
 - Registry replacement for all Segoe UI font mappings
 - Single-button reset back to the default Segoe UI font
 
 ## Outcome
 
-Published on GitHub with one release.
+Published on [[GitHub]] with one release.
 
 ## Notes
 
-I absolutely love customizing the appearance of everything. Windows doesn't even allow you to change the system font, so I decided to do the job for them.
+I absolutely love customizing the appearance of everything. [[Windows]] doesn't even allow you to change the system font, so I decided to do the job for them.

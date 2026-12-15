@@ -19,8 +19,8 @@ tags:
 
 ## Overview
 
-An unfinished CS:GO fragmovie and the author's first serious video edit. Only the render remains, uploaded as an unlisted YouTube video on 2020-07-08 (14 seconds).
+An unfinished [[CS:GO]] fragmovie and the author's first serious video edit. Only the render remains, uploaded as an unlisted [[YouTube]] video on 2020-07-08 (14 seconds).
 
 ## Outcome
 
-Uploaded unlisted on YouTube; never finished.
+Uploaded unlisted on [[YouTube]]; never finished.

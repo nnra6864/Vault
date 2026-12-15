@@ -25,7 +25,7 @@ tags:
 
 ## Overview
 
-A personal guide for setting up Windows 10, formatted for Obsidian (also see [[Windows 10 Setup Guide]]).
+A personal guide for setting up Windows 10, formatted for [[Obsidian]] (also see [[Windows 10 Setup Guide]]).
 
 ## Outcome
 
@@ -33,4 +33,4 @@ Archived and unmaintained after I switched to [[Linux]].
 
 ## Notes
 
-This is unlikely to get updated because Windows is dogshit.
+This is unlikely to get updated because [[Windows]] is dogshit.

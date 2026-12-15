@@ -41,14 +41,14 @@ tags:
 
 ## Overview
 
-An endless space shooter built in Unity, featuring a destructive, costly dashing ability. Originally built using Unity Visual Scripting (`SpaceConquerorVS`), then rewritten from scratch in C# (`SpaceConqueror`) for university finals and revisited in 2026.
+An endless space shooter built in [[Unity]], featuring a destructive, costly dashing ability. Originally built using Unity Visual Scripting (`SpaceConquerorVS`), then rewritten from scratch in [[C#]] (`SpaceConqueror`) for university finals and revisited in 2026.
 
 ## What I built
 
-- Original Visual Scripting version ([SpaceConquerorVS](https://github.com/nnra6864/SpaceConquerorVS)), playable on itch.io
-- Full C# rewrite with movement, scalable dashing, enemy waves, and an audio system
-- Original soundtrack created in FL Studio and published on SoundCloud
+- Original Visual Scripting version ([SpaceConquerorVS](https://github.com/nnra6864/SpaceConquerorVS)), playable on [[itch.io]]
+- Full [[C#]] rewrite with movement, scalable dashing, enemy waves, and an audio system
+- Original soundtrack created in [[FL Studio]] and published on [[SoundCloud]]
 
 ## Outcome
 
-Finished and playable on itch.io, with the C# rewrite completed for university finals at [[Metropolitan University]].
+Finished and playable on [[itch.io]], with the [[C#]] rewrite completed for university finals at [[Metropolitan University]].

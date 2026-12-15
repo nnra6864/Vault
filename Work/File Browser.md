@@ -29,9 +29,9 @@ tags:
 
 ## Overview
 
-Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless Podman). I took the official File Browser
+Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless [[Podman]]). I took the official File Browser
 compose file, adjusted it for Podman and made it as minimal and efficient as possible. The repository is on my
-Forgejo instance, with Arch install, run, update and stop instructions in the README.
+[[Forgejo]] instance, with [[Arch Linux|Arch]] install, run, update and stop instructions in the README.
 
 ## Outcome
 

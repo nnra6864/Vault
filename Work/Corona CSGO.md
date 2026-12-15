@@ -29,11 +29,11 @@ tags:
 
 ## Overview
 
-A 2-minute CS:GO fragvideo uploaded two days after [[Sentiment CSGO]], in March 2020. Its description says it was made just for fun.
+A 2-minute [[CS:GO]] fragvideo uploaded two days after [[Sentiment CSGO]], in March 2020. Its description says it was made just for fun.
 
 ## What I built
 
-- Recorded and picked the CS:GO clips
+- Recorded and picked the [[CS:GO]] clips
 - Edited the video and synced it to the song
 
 ## Outcome

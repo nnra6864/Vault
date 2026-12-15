@@ -43,14 +43,14 @@ tags:
 
 ## Overview
 
-A Podman setup for [omnisearch](https://git.bwaaa.space/omnisearch/about/) (with its beaker component) on my
+A [[Podman]] setup for [omnisearch](https://git.bwaaa.space/omnisearch/about/) (with its beaker component) on my
 [[Homelab]] (server "Ergasterion"). The repo also uses pasta for rootless networking.
 
 ## What I built
 
-- A simple Dockerfile and Podman compose file that builds, runs and installs omnisearch
+- A simple Dockerfile and [[Podman]] compose file that builds, runs and installs omnisearch
 - Branding customization through an `APP_NAME` env variable that sets the labels and tab name
-- Alpine as the base image for a minimal footprint
+- [[Alpine]] as the base image for a minimal footprint
 - Documented usage: build, run, update and stop with `podman compose`
 - Secured behind [[NetBird]]
 

@@ -33,16 +33,16 @@ tags:
 
 ## Overview
 
-A 26-second CS:GO edit synced to *Still Cold* by Night Lovell, with clips recorded using the
-skeet.cc / gamesense.pub cheat.
+A 26-second [[CS:GO]] edit synced to *Still Cold* by Night Lovell, with clips recorded using the
+[[skeet.cc]] / [[gamesense.pub]] cheat.
 
 ## What I built
 
-Gathered and recorded the clips, edited and synced them in Premiere Pro, made the thumbnail in Photoshop.
+Gathered and recorded the clips, edited and synced them in [[Premiere Pro]], made the thumbnail in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee. I came back to the song later for
+Published on [[YouTube]] and [[Odysee]]. I came back to the song later for
 [[Still Cold ft. Skeet.cc Gamesense.pub CSGO]] (Dec 2020), my first finished fragmovie.
 
 ## Notes

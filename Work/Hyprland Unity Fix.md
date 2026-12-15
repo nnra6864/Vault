@@ -46,19 +46,19 @@ tags:
 
 ## Overview
 
-A collection of Hyprland window rules, Nix integration and shell scripts that work around Unity Editor issues on Wayland (such as popups instantly closing, tooltips stealing focus and UI stalls).
+A collection of [[Hyprland]] window rules, [[Nix]] integration and shell scripts that work around [[Unity]] Editor issues on [[Wayland]] (such as popups instantly closing, tooltips stealing focus and UI stalls).
 
 ## What I built
 
-- Hyprland window rules in both Lua and Hyprlang (`UnityFix.conf`) so Unity windows keep input focus, tooltips do not steal focus, and pickers open near the cursor
+- [[Hyprland]] window rules in both [[Lua]] and Hyprlang (`UnityFix.conf`) so [[Unity]] windows keep input focus, tooltips do not steal focus, and pickers open near the cursor
 - `ReloadUnity.sh`: opens a small floating `wev` window and rapidly toggles focus with Unity to trigger a reload
 - `ListNewWindows.sh`: uses `hyprctl` to inspect newly opened windows that close immediately
-- NixOS / Home Manager flake module (contributed by Spebby)
+- [[NixOS]] / Home Manager flake module (contributed by Spebby)
 
 ## Outcome
 
-10 stars on GitHub. I stopped using Unity due to its SaaS business model, so the README notes that users should test whether the fixes are still needed on newer Unity versions.
+10 stars on [[GitHub]]. I stopped using [[Unity]] due to its SaaS business model, so the README notes that users should test whether the fixes are still needed on newer Unity versions.
 
 ## Notes
 
-Collection of fixes and workarounds needed due to Unity devs being highly competent.
+Collection of fixes and workarounds needed due to [[Unity]] devs being highly competent.

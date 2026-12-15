@@ -51,14 +51,14 @@ tags:
 
 ## Overview
 
-My Nord-themed Hyprland desktop configuration and dotfiles, generated with [[Ricer]]. Earlier dotfiles were called HyprNord. Documented in [[Arch Setup]].
+My [[Nord]]-themed [[Hyprland]] desktop configuration and dotfiles, generated with [[Ricer]]. Earlier dotfiles were called HyprNord. Documented in [[Arch Setup]].
 
 ## What I built
 
-- Full `~/.config` setup for Hyprland, `fish` shell (setting `$EDITOR`/`$VISUAL` to `nvim`), shaders and desktop theming
+- Full `~/.config` setup for [[Hyprland]], `fish` shell (setting `$EDITOR`/`$VISUAL` to `nvim`), shaders and desktop theming
 - Git submodule integration for [[Neovim Config]], shaders, [[Ricer]] and companion tools like [[Hyprmouse]]
-- PipeWire configuration locking microphone input volume to block automatic gain control (`99-lock-mic-volume.conf`)
+- [[PipeWire]] configuration locking microphone input volume to block automatic gain control (`99-lock-mic-volume.conf`)
 
 ## Outcome
 
-Actively used daily on Arch Linux with 1,576 commits and 2 GitHub stars; planned to be replaced by Ktisis (built on [[Kosm]]).
+Actively used daily on [[Arch Linux]] with 1,576 commits and 2 [[GitHub]] stars; planned to be replaced by Ktisis (built on [[Kosm]]).

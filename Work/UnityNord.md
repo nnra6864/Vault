@@ -28,7 +28,7 @@ tags:
 
 ## Overview
 
-A Nord color theme for the Unity Editor, distributed as `UnityNord.json` for the Unity Editor Themes plugin.
+A Nord color theme for the [[Unity]] Editor, distributed as `UnityNord.json` for the Unity Editor Themes plugin.
 
 ## What I built
 

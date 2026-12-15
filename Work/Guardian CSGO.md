@@ -31,7 +31,7 @@ tags:
 
 ## Overview
 
-A 2-minute CS:GO fragmovie set to *Guardian* by Tristam. It was dedicated to friends I played with (Plumman, Minefield, Lighton, McCloud, Nemza), and its description called it "the best video I've ever made" at the time.
+A 2-minute [[CS:GO]] fragmovie set to *Guardian* by Tristam. It was dedicated to friends I played with ([[Plumman]], Minefield, Lighton, McCloud, Nemza), and its description called it "the best video I've ever made" at the time.
 
 ## What I built
 

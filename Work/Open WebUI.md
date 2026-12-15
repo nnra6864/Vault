@@ -32,15 +32,15 @@ tags:
 
 ## Overview
 
-A self-hosted Open WebUI instance on my server Ergasterion (rootless Podman, see [[Homelab]]), reachable behind
+A self-hosted Open WebUI instance on my server Ergasterion (rootless [[Podman]], see [[Homelab]]), reachable behind
 [[NetBird]].
 
 ## What I built
 
-- Took the official compose file, adjusted it for Podman and made it as minimal and efficient as possible
+- Took the official compose file, adjusted it for [[Podman]] and made it as minimal and efficient as possible
 - Connected my own [[SearXNG]] instance for web search
-- Added crawl4ai for crawling
-- Secured it behind NetBird, with [[Angie]] in front
+- Added [[crawl4ai]] for crawling
+- Secured it behind [[NetBird]], with [[Angie]] in front
 
 ## Outcome
 

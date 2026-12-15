@@ -22,11 +22,11 @@ tags:
 
 ## Overview
 
-A short document of directory layout, asset naming, and C# formatting conventions the author used to follow for Unity projects.
+A short document of directory layout, asset naming, and [[C#]] formatting conventions the author used to follow for Unity projects.
 
 ## What I built
 
-- Documented folder hierarchy (`Git`, `Builds`, `Project` with Blender/FLStudio/Krita/Unity) and C# naming/declaration-order rules
+- Documented folder hierarchy (`Git`, `Builds`, `Project` with [[Blender]]/[[FL Studio|FLStudio]]/[[Krita]]/[[Unity]]) and [[C#]] naming/declaration-order rules
 
 ## Outcome
 

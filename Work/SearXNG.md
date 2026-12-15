@@ -37,11 +37,11 @@ tags:
 
 ## Overview
 
-The metasearch engine on my [[Homelab]] (server "Ergasterion"), running in rootless Podman.
+The metasearch engine on my [[Homelab]] (server "Ergasterion"), running in rootless [[Podman]].
 
 ## What I built
 
-- Took the official SearXNG compose file and adjusted it for Podman, kept as minimal and efficient as possible
+- Took the official SearXNG compose file and adjusted it for [[Podman]], kept as minimal and efficient as possible
 - Secured it behind [[NetBird]]
 
 ## Outcome

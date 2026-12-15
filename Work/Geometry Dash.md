@@ -37,7 +37,7 @@ Playing, creating layouts, verifying levels, and producing level showcases in *G
 
 ## What I built
 
-- **Profile stats (GDBrowser):** 7,002 stars, 204 demons, 18 moons, 12,321 diamonds, 161 coins, 1,273 user coins, global rank ~89,083, and 19 followers
+- **Profile stats ([[GDBrowser]]):** 7,002 stars, 204 demons, 18 moons, 12,321 diamonds, 161 coins, 1,273 user coins, global rank ~89,083, and 19 followers
 - **Hardest completions:** *Windy Landscape* (2020-04, 2,309 attempts) followed by *Acropolis* (2020-05, ~3,000 attempts)
 - **Verifications:** *A B C* by LnGoliat (Medium Demon, 2020-04) and 2nd victor of *Mastemah* by LnGoliat (Insane Demon, 2020-03)
 - **Layouts & collabs:** Built layouts including *Ghost in the Dark* (Extreme Demon layout), *Warriors* (Extreme Demon layout, 7.2k views), *Five Hours* (Extreme Demon NC layout, 2.6k views), *Marenol II* ("my masterpiece"), and *Mortals* preview (2.5k views); contributed collab parts to *Taurus*, *Taurus II*, *Monster* (with Plumman), *Alias Gigacollab* (two entries), and *Enervation*

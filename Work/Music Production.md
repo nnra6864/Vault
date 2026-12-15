@@ -31,12 +31,12 @@ tags:
 
 I am not a music producer. I mostly make SFX, plus a few songs for my games, which I consider rough. The songs are
 from [[Save The Nord]], [[TeleShooter]] (Level 1 and Menu Loop), [[Potential]], and a remake of the Punisher theme for
-my [[Zombie Plague]] remake attempt ("Zombie Plague - Survivor" on SoundCloud). [[Volcanic Rush]] also lists FL Studio
+my [[Zombie Plague]] remake attempt ("Zombie Plague - Survivor" on SoundCloud). [[Volcanic Rush]] also lists [[FL Studio]]
 as a tool.
 
 ## What I do
 
-- Songs are made in FL Studio. I later switched to Reaper, where the later SFX were made
+- Songs are made in [[FL Studio]]. I later switched to [[Reaper]], where the later SFX were made
 - Everything is published free on [SoundCloud](https://soundcloud.com/nnra-820924319), 73 tracks. They are mostly game
   SFX sets (Save The Nord, [[Hopeless]] with Anger, Depression and Exasperation enemy sounds, Potential, and
   shoot, dash and explosion sets) plus the songs above. Other sets are SFX for my games

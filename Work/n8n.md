@@ -42,7 +42,7 @@ tags:
 
 ## Overview
 
-The workflow automation service on my [[Homelab]] (server "Ergasterion"), running in rootless Podman.
+The workflow automation service on my [[Homelab]] (server "Ergasterion"), running in rootless [[Podman]].
 
 ## What I built
 

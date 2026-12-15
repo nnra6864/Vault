@@ -36,13 +36,13 @@ tags:
 
 ## Overview
 
-Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless Podman). I took the official PostgreSQL
+Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless [[Podman]]). I took the official [[Postgres|PostgreSQL]]
 compose file, adjusted it for Podman and made it as minimal and efficient as possible. It serves the database for my services, such as [[Nextcloud]].
 
 ## What I built
 
 - A hardened instance where databases cannot see each other
-- A pgAdmin4 instance as the web UI
+- A [[pgAdmin4]] instance as the web UI
 - Access secured behind [[NetBird]]
 
 ## Technical highlights

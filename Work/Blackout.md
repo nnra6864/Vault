@@ -22,12 +22,12 @@ tags:
 
 ## Overview
 
-A Blender project created for the Blackout background image.
+A [[Blender]] project created for the Blackout background image.
 
 ## What I built
 
-- Modeled and rendered the Blackout background scene in Blender
+- Modeled and rendered the Blackout background scene in [[Blender]]
 
 ## Outcome
 
-Published the `.blend` project to Git and GitHub.
+Published the `.blend` project to Git and [[GitHub]].

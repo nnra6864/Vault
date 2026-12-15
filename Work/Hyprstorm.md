@@ -33,8 +33,8 @@ tags:
 
 ## Overview
 
-A snowy screen shader for Hyprland, written as a Mustache template. Requires `debug:damage_tracking = off` in Hyprland.
+A snowy screen [[shader]] for [[Hyprland]], written as a [[Mustache]] template. Requires `debug:damage_tracking = off` in Hyprland.
 
 ## Outcome
 
-Published on GitHub.
+Published on [[GitHub]].

@@ -35,14 +35,14 @@ tags:
 
 ## Overview
 
-A keyboard-driven Wayland pointer control utility written in Zig. The name comes from Greek *skopos* (Σκοπός), the mark or target upon which you fix your eyes.
+A keyboard-driven [[Wayland]] pointer control utility written in [[Zig]]. The name comes from Greek *skopos* (Σκοπός), the mark or target upon which you fix your eyes.
 
 ## Technical highlights
 
-- Direct Wayland integration via `zig-wayland` and `libwayland-client` using `wlr-virtual-pointer`, `wlr-layer-shell`, `xdg-output`, and `wl_shm`
+- Direct [[Wayland]] integration via `zig-wayland` and `libwayland-client` using `wlr-virtual-pointer`, `wlr-layer-shell`, `xdg-output`, and `wl_shm`
 - Keyboard input handling with `libxkbcommon`
 - System font discovery via `fontconfig` and glyph rasterization into a bitmap atlas with `stb_truetype`
 
 ## Outcome
 
-Archived after ~1 week of development. Taught me a great deal about Zig ([[Zig Notes]]) and Wayland protocols, and I will likely pick it up again at some point.
+Archived after ~1 week of development. Taught me a great deal about Zig ([[Zig Notes]]) and [[Wayland]] protocols, and I will likely pick it up again at some point.

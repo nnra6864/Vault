@@ -29,15 +29,15 @@ tags:
 
 ## Overview
 
-A personal website written entirely in plain HTML, CSS and JavaScript without any libraries or utilities.
+A personal website written entirely in plain [[HTML]], [[CSS]] and [[JavaScript]] without any libraries or utilities.
 
 ## What I built
 
-- Multi-page personal website hosted on GitHub Pages, built from scratch without external libraries
+- Multi-page personal website hosted on [[GitHub]] Pages, built from scratch without external libraries
 
 ## Outcome
 
-Finished and hosted on GitHub Pages; no longer updated.
+Finished and hosted on [[GitHub]] Pages; no longer updated.
 
 ## Notes
 

@@ -34,7 +34,7 @@ tags:
 
 ## Overview
 
-A C# Unity module acting as a one-way bridge from JSON to Unity types and UI components, built on Newtonsoft JSON (`com.unity.nuget.newtonsoft-json`) and [[NnUnityTextUtils]].
+A [[C#]] [[Unity]] module acting as a one-way bridge from JSON to Unity types and UI components, built on [[Newtonsoft JSON]] (`com.unity.nuget.newtonsoft-json`) and [[NnUnityTextUtils]].
 
 ## What I built
 

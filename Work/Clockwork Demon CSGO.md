@@ -25,15 +25,15 @@ tags:
 
 ## Overview
 
-A CS:GO edit using gameplay clips recorded with Skeet.
+A [[CS:GO]] edit using gameplay clips recorded with [[Skeet]].
 
 ## What I built
 
-- Recorded CS:GO clips, edited the video in Premiere Pro, and prepared graphics in Photoshop.
+- Recorded [[CS:GO]] clips, edited the video in [[Premiere Pro]], and prepared graphics in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and Odysee.
 
 ## Notes
 

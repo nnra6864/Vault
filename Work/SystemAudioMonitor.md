@@ -32,12 +32,12 @@ tags:
 
 ## Overview
 
-A C# project that captures the loudness of whatever the system is playing. It works on Linux and Windows.
+A [[C#]] project that captures the loudness of whatever the system is playing. It works on [[Linux]] and [[Windows]].
 
 ## What I built
 
-- Linux capture through PulseAudio, reading audio with `parec`
-- Windows capture using code taken from NAudio's CoreAudio (WASAPI) classes
+- [[Linux]] capture through [[PulseAudio]], reading audio with `parec`
+- [[Windows]] capture using code taken from [[NAudio]]'s CoreAudio ([[WASAPI]]) classes
 
 ## Technical highlights
 

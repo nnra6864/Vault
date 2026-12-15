@@ -20,8 +20,8 @@ tags:
 
 ## Overview
 
-An idea for a chat app in C++. The only trace is a saved AI-generated outline in my vault: a client and server using
-Boost.Asio, OpenSSL encryption, a JSON config and user login, with private messages, rooms, file transfer and a Qt GUI
+An idea for a chat app in [[C++]]. The only trace is a saved AI-generated outline in my vault: a client and server using
+[[Boost.Asio]], [[OpenSSL]] encryption, a JSON config and user login, with private messages, rooms, file transfer and a [[Qt]] GUI
 listed as possible next steps.
 
 ## Outcome

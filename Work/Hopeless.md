@@ -46,11 +46,11 @@ tags:
 
 ## Overview
 
-A Unity game created for [MET Talents 2023](https://www.metropolitan.ac.rs/novosti/odrzano-finale-met-talenta-2023/) (the Metropolitan University Game Challenge) at [[Metropolitan University]], built around the theme of mental health improvement and prevention of stress and anxiety. Stylized in the logo as *Hope<*.
+A [[Unity]] game created for [MET Talents 2023](https://www.metropolitan.ac.rs/novosti/odrzano-finale-met-talenta-2023/) (the Metropolitan University Game Challenge) at [[Metropolitan University]], built around the theme of mental health improvement and prevention of stress and anxiety. Stylized in the logo as *Hope<*.
 
 ## What I built
 
-- Game logic, shaders, and visual effects in Unity (C#, ShaderLab, HLSL), with a focus on experimenting with the VFX Graph
+- Game logic, [[shader|shaders]], and visual effects in [[Unity]] ([[C#]], [[ShaderLab]], [[HLSL]]), with a focus on experimenting with the [[VFX Graph]]
 - Original soundtrack published on [SoundCloud](https://soundcloud.com/nnra-820924319/sets/hope)
 - 2D art and video editing for the [playthrough](https://www.youtube.com/watch?v=5PuP6CiHfyE) and [challenge presentation](https://www.youtube.com/watch?v=bP9LCOJZCvY)
 
@@ -60,4 +60,4 @@ Won the MET Talents 2023 award. Published on [itch.io](https://nnra.itch.io/hope
 
 ## Notes
 
-I actually won the thing. This is not my best game at all, and I spent most of my time experimenting with the VFX Graph.
+I actually won the thing. This is not my best game at all, and I spent most of my time experimenting with the [[VFX Graph]].

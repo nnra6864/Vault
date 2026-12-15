@@ -24,7 +24,7 @@ tags:
 
 ## Overview
 
-An idea for a tool, written in Zig, that logs which apps you use on Hyprland. The private repository was created on
+An idea for a tool, written in [[Zig]], that logs which apps you use on [[Hyprland]]. The private repository was created on
 2026-06-09 with 4 initial commits (about 2 KB of Zig).
 
 ## Outcome

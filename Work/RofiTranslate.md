@@ -30,11 +30,11 @@ tags:
 
 ## Overview
 
-A shell-based desktop translation utility built around Rofi and `translate-shell`, designed to be bound to a keybind (such as in Hyprland).
+A shell-based desktop translation utility built around [[Rofi]] and `translate-shell`, designed to be bound to a keybind (such as in [[Hyprland]]).
 
 ## What I built
 
-- Rofi prompt flow to pick input and output languages, enter text, translate via `translate-shell`, and copy the result to the clipboard
+- [[Rofi]] prompt flow to pick input and output languages, enter text, translate via `translate-shell`, and copy the result to the clipboard
 
 ## Outcome
 

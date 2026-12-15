@@ -31,14 +31,14 @@ tags:
 ## Overview
 
 The Angie web server and reverse proxy setup for my self-hosted server Ergasterion, which runs everything in rootless
-Podman ([[Homelab]]). Services such as [[NetBird]], [[Monitoring Stack]] and [[Open WebUI]] are fronted by it.
+[[Podman]] ([[Homelab]]). Services such as [[NetBird]], [[Monitoring Stack]] and [[Open WebUI]] are fronted by it.
 
 ## What I built
 
 - A complete Angie configuration with HTTP/2 and HTTP/3 (HTTP/3 is temporarily disabled because of slow speeds on my motherboard)
 - ACME certificate handling
 - Compression
-- NetBird support
+- [[NetBird]] support
 - Reusable snippets for HTTP/3, ACME, security and WebSockets
 
 ## Outcome

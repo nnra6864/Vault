@@ -21,6 +21,9 @@ Almost all of it was done solo.
   it as design, direction, review and integration, not hand-written code.
 - **Contributions** list merged PRs unless marked *(open)*. Rejected PRs are never listed.
 - **`status: idea`** → never really built. Don't present it as work done.
+- **Wikilinks everywhere.** Link every reference to something I have or might have a note for
+  (projects, tools, languages, people, platforms, concepts), even if the note doesn't exist yet:
+  `[[Hyprland]]`, `[[Kubanana]]`. A link to a missing note is intended, not an error.
 - **Building a role-specific CV:** filter by topic tags, then prefer entries with larger
   `metrics`, longer `duration`, `finished`/`active`/`maintained` status and real outcomes.
 

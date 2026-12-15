@@ -25,11 +25,11 @@ tags:
 
 ## Overview
 
-My second attempt at creating a serious CS:GO edit, using After Effects, Premiere Pro and Photoshop.
+My second attempt at creating a serious [[CS:GO]] edit, using [[After Effects]], [[Premiere Pro]] and [[Photoshop]].
 
 ## Outcome
 
-Abandoned and published on YouTube as-is.
+Abandoned and published on [[YouTube]] as-is.
 
 ## Notes
 

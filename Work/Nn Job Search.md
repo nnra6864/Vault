@@ -31,19 +31,19 @@ tags:
 ## Overview
 
 An automation that runs on my self-hosted [[n8n]] ([[Homelab]]). It searches many job platforms, uses an AI model to
-review my CV against the offers it finds, and notifies me through Matrix.
+review my CV against the offers it finds, and notifies me through [[Matrix]].
 
 ## What I built
 
 A single [[n8n]] workflow, run manually:
 
-1. **Setup:** posts a dated separator to a Matrix room, reads my CV PDF and converts it to Markdown.
+1. **Setup:** posts a dated separator to a [[Matrix]] room, reads my CV PDF and converts it to Markdown.
 2. **Sources:** four job boards defined as small config nodes (URL with search filters plus CSS selectors for listing,
-   title and description): LinkedIn, Hitmarker, Games Jobs Direct and Remote Game Jobs. The filters are remote
+   title and description): [[LinkedIn]], [[Hitmarker]], Games Jobs Direct and Remote Game Jobs. The filters are remote
    Unity/game-dev roles from entry to intermediate level. New boards are added by copying a node.
 3. **Scraping:** fetches each board with browser-like headers, extracts listing links, strips tracking parameters and
    makes the URLs absolute.
-4. **Dedupe:** compares listings against a PostgreSQL `jobs` table, so each offer is processed only once.
+4. **Dedupe:** compares listings against a [[Postgres|PostgreSQL]] `jobs` table, so each offer is processed only once.
 5. **Per job:** fetches the page, extracts title and description, converts the HTML to Markdown and normalises whitespace.
 6. **Scoring:** a local Qwen3.5 9B model (GGUF, through an OpenAI-compatible endpoint) rates the CV against the job from
    0 to 100. The prompt weights hard requirements over nice-to-haves and uses a defined rubric, with strict JSON-schema

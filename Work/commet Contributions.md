@@ -29,7 +29,7 @@ tags:
 
 ## Overview
 
-Contributions to [commet](https://github.com/commetchat/commet), a Matrix client written in Flutter/Dart.
+Contributions to [commet](https://github.com/commetchat/commet), a [[Matrix]] client written in [[Flutter]]/[[Dart]].
 
 ## Pull requests
 

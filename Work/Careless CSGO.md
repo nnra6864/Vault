@@ -28,13 +28,13 @@ tags:
 
 ## Overview
 
-A CS:GO fragmovie edit made to mark reaching 500 subscribers, with clips recorded using Skeet.
+A [[CS:GO]] fragmovie edit made to mark reaching 500 subscribers, with clips recorded using [[Skeet]].
 
 ## What I built
 
-- Recorded CS:GO clips using Skeet
-- Edited the video in Premiere Pro and created the thumbnail in Photoshop
+- Recorded [[CS:GO]] clips using [[Skeet]]
+- Edited the video in [[Premiere Pro]] and created the thumbnail in [[Photoshop]]
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and Odysee.

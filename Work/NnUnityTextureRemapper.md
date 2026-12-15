@@ -28,7 +28,7 @@ tags:
 
 ## Overview
 
-A Unity editor window for building a new texture out of channels taken from one or more input textures. It is
+A [[Unity]] editor window for building a new texture out of channels taken from one or more input textures. It is
 made and tested in Unity 6 and installs as a git package. It is in active use.
 
 ## What I built
@@ -37,12 +37,12 @@ made and tested in Unity 6 and installs as a git package. It is in active use.
 - Add and remove input textures and per-channel mappings (From channel, To channel)
 - An `Invert` option per mapping, e.g. Roughness to Smoothness
 - Output saved as a new texture at a chosen path
-- README examples for Metallic and Roughness to MetallicSmoothness, and ARM to MAS (the map layout Unity Terrain expects)
+- README examples for Metallic and Roughness to MetallicSmoothness, and ARM to MAS (the map layout [[Unity]] Terrain expects)
 
 ## Technical highlights
 
-- Unity editor extension in C#
-- Solves a common baking gap: Blender bakes Metallic and Roughness easily, while Unity expects Metallic in R and Smoothness in A
+- [[Unity]] editor extension in [[C#]]
+- Solves a common baking gap: [[Blender]] bakes Metallic and Roughness easily, while Unity expects Metallic in R and Smoothness in A
 
 ## Outcome
 

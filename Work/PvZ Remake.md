@@ -31,9 +31,9 @@ tags:
 
 ## Overview
 
-A Plants vs Zombies remake made in Unity, with a magic/fantasy theme and voxel art made in MagicaVoxel. I led the
-project. The team was Kalu, Trowee and thebrainhand. daki helped with some ideas and feedback, and Dr Fix contributed
-plant designs and ideas. Work started when I created the project's Discord server on 2023-06-28. The last dev
+A [[Plants vs Zombies]] remake made in [[Unity]], with a magic/fantasy theme and voxel art made in [[MagicaVoxel]]. I led the
+project. The team was [[Kalu]], [[Trowee]] and thebrainhand. daki helped with some ideas and feedback, and Dr Fix contributed
+plant designs and ideas. Work started when I created the project's [[Discord]] server on 2023-06-28. The last dev
 screenshots are from 2023-07-20, so it ran for about a month.
 
 ## What I built

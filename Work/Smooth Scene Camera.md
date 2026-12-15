@@ -37,14 +37,14 @@ tags:
 
 ## Overview
 
-A Unity Editor tool that brings smooth scene camera zoom to Unity, built with Unity 6.
+A [[Unity]] Editor tool that brings smooth scene camera zoom to Unity, built with Unity 6.
 
 ## What I built
 
-- Smooth scroll-wheel zoom in the Unity Scene view using Unity's Editor Coroutines package
+- Smooth scroll-wheel zoom in the Unity Scene view using [[Unity]]'s Editor Coroutines package
 - Preferences window with settings for zoom amount, distance power exponent, duration, easing function (default Expo Out), near zoom limit and toggle
 - Packaged for installation via Unity Package Manager (git URL), Unity Asset Store, or `.unitypackage` releases
 
 ## Outcome
 
-Published on the Unity Asset Store and GitHub with four releases and a showcase video on YouTube.
+Published on the [[Unity]] Asset Store and [[GitHub]] with four releases and a showcase video on [[YouTube]].

@@ -22,7 +22,7 @@ tags:
 
 ## Overview
 
-A simple, minimalistic logo created for the [[NnStdios]] team using the Nord color scheme.
+A simple, minimalistic logo created for the [[NnStdios]] team using the [[Nord]] color scheme.
 
 ## What I built
 

@@ -35,8 +35,8 @@ Video tutorial scripts in Serbian, made for [[Metropolitan University]]. A priva
 
 ## What I built
 
-- **Lerp**: linear interpolation in Unity, implemented with a coroutine and a clamped lerp position over a set duration, applied to position, rotation and color. It then covers easing (SineIn, CubicOut and similar, formulas from easings.net), implemented with an `AnimationCurve` and `LerpUnclamped`
-- **Post Processing**: step-by-step URP setup: creating a project, installing URP, configuring the URP asset and Graphics/Quality settings, adding a Global Volume with a Bloom override, and testing it with an emissive material
+- **Lerp**: linear interpolation in [[Unity]], implemented with a coroutine and a clamped lerp position over a set duration, applied to position, rotation and color. It then covers easing (SineIn, CubicOut and similar, formulas from easings.net), implemented with an `AnimationCurve` and `LerpUnclamped`
+- **Post Processing**: step-by-step [[URP]] setup: creating a project, installing URP, configuring the URP asset and Graphics/Quality settings, adding a Global Volume with a Bloom override, and testing it with an emissive material
 - Planned but not written: how to morph images, and how to add UI blur
 
 ## Outcome

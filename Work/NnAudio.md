@@ -26,8 +26,8 @@ tags:
 
 ## Overview
 
-A C# audio package for Unity.
+A [[C#]] audio package for [[Unity]].
 
 ## Outcome
 
-Actively used in Unity projects.
+Actively used in [[Unity]] projects.

@@ -31,7 +31,7 @@ tags:
 
 ## Overview
 
-A minimal, convenience-first, quality-oriented mpv configuration actively used together with [[Tachytome]].
+A minimal, convenience-first, quality-oriented [[mpv]] configuration actively used together with [[Tachytome]].
 
 ## What I built
 

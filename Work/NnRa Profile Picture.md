@@ -25,8 +25,8 @@ tags:
 
 ## Overview
 
-Blender project for my current profile picture.
+[[Blender]] project for my current profile picture.
 
 ## Outcome
 
-Used as my current profile picture, with the source files published on GitHub.
+Used as my current profile picture, with the source files published on [[GitHub]].

@@ -28,7 +28,7 @@ tags:
 A fork of [Maple Mono](https://font.subf.dev), an open-source monospace font with round corners, ligatures and
 Nerd Font icons. I use the fork to build the font with my own settings, toggling a few font features. The fork was created in Aug 2026.
 
-Maple Mono is my font everywhere: on my system and in every project I ship, including [[Katana]], [[zeux]], [[agon]]
+[[Maple Mono]] is my font everywhere: on my system and in every project I ship, including [[Katana]], [[zeux]], [[agon]]
 and [[Ousia]].
 
 ## AI use

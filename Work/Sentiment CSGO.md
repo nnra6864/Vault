@@ -29,11 +29,11 @@ tags:
 
 ## Overview
 
-A 6-minute CS:GO fragvideo set to a track by Ry3. At 383 seconds it is the longest CS:GO edit on the channel.
+A 6-minute [[CS:GO]] fragvideo set to a track by Ry3. At 383 seconds it is the longest CS:GO edit on the channel.
 
 ## What I built
 
-- Recorded and picked the CS:GO clips
+- Recorded and picked the [[CS:GO]] clips
 - Edited the video and synced it to a track by Ry3
 
 ## Outcome

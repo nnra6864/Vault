@@ -39,17 +39,17 @@ tags:
 
 ## Overview
 
-A Flappy Bird remake with time manipulation. It is set in the middle of a heavy thunderstorm: the player flies through
+A [[Flappy Bird]] remake with time manipulation. It is set in the middle of a heavy thunderstorm: the player flies through
 lightning strikes and uses time-control abilities to obliterate lightning rods.
 
 ## What I built
 
-- The game in Unity (C# and shaders)
-- The soundtrack in FL Studio, published as a SoundCloud set
-- Thumbnail art in Photoshop and a trailer edited in Premiere Pro
-- Release on itch.io
+- The game in [[Unity]] ([[C#]] and [[shader|shaders]])
+- The soundtrack in [[FL Studio]], published as a SoundCloud set
+- Thumbnail art in [[Photoshop]] and a trailer edited in [[Premiere Pro]]
+- Release on [[itch.io]]
 
 ## Outcome
 
-Finished and published on itch.io, with a YouTube video and a SoundCloud soundtrack. 36 commits between December 2023
+Finished and published on [[itch.io]], with a YouTube video and a SoundCloud soundtrack. 36 commits between December 2023
 and June 2024.

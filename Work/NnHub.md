@@ -13,6 +13,6 @@ tags:
 
 ## Overview
 
-A replacement for Unity Hub that solves its main annoyances. It never really got done. My only note lists things to
+A replacement for [[Unity Hub]] that solves its main annoyances. It never really got done. My only note lists things to
 change in an existing app: replace both intros, replace the tray icons, replace the banner image, and bump the node and
 npm versions in `package.json`.

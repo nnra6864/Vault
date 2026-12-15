@@ -25,15 +25,15 @@ tags:
 
 ## Overview
 
-A CS:GO edit built with clips recorded using Skeet, left unfinished and abandoned.
+A [[CS:GO]] edit built with clips recorded using [[Skeet]], left unfinished and abandoned.
 
 ## What I built
 
-- Recorded CS:GO clips, edited them in After Effects and Premiere Pro, and created assets in Photoshop.
+- Recorded [[CS:GO]] clips, edited them in [[After Effects]] and [[Premiere Pro]], and created assets in [[Photoshop]].
 
 ## Outcome
 
-Uploaded to YouTube, though the project was abandoned before completion.
+Uploaded to [[YouTube]], though the project was abandoned before completion.
 
 ## Notes
 

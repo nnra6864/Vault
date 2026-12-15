@@ -21,12 +21,12 @@ tags:
 
 ## Overview
 
-A Nord-themed 3D recreation of the CS:GO intro.
+A [[Nord]]-themed 3D recreation of the [[CS:GO]] intro.
 
 ## What I built
 
-Modeled, animated and rendered the intro in Blender.
+Modeled, animated and rendered the intro in [[Blender]].
 
 ## Outcome
 
-Published on YouTube.
+Published on [[YouTube]].

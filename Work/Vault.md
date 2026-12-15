@@ -34,7 +34,7 @@ tags:
 
 ## Overview
 
-My public Obsidian vault ("NnVault") built with Quartz to share notes and guides online.
+My public [[Obsidian]] vault ("NnVault") built with [[Quartz]] to share notes and guides online.
 
 ## What I built
 

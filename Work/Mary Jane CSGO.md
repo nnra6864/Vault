@@ -25,15 +25,15 @@ tags:
 
 ## Overview
 
-A CS:GO fragmovie with clips recorded using the skeet.cc / gamesense.pub cheat.
+A [[CS:GO]] fragmovie with clips recorded using the [[Skeet|skeet.cc]] / gamesense.pub cheat.
 
 ## What I built
 
-- Gathered and recorded CS:GO clips, edited them in Premiere Pro and created the thumbnail in Photoshop
+- Gathered and recorded [[CS:GO]] clips, edited them in [[Premiere Pro]] and created the thumbnail in [[Photoshop]]
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and [[Odysee]].
 
 ## Notes
 

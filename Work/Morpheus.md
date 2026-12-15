@@ -23,15 +23,15 @@ tags:
 
 ## Overview
 
-A job at Morpheus on **MorpheusZ**, an open world game built in Unity.
+A job at Morpheus on **MorpheusZ**, an open world game built in [[Unity]].
 
-I found the job through Upwork, then moved to Discord and Hubstaff. It was a contract job paid hourly, at very low pay
+I found the job through [[Upwork]], then moved to [[Discord]] and [[Hubstaff]]. It was a contract job paid hourly, at very low pay
 (~$3-4/h). Hubstaff took a desktop screenshot every 15 minutes. I quit after about a month.
 
 ## What I built
 
 - Resolved a major editor performance issue with a single line change
-- Created [[TimelineMaker]], a tool for editing the Unity Timeline with scene objects
+- Created [[TimelineMaker]], a tool for editing the [[Unity]] Timeline with scene objects
 - Made a tool for the translator that let her iterate quickly, with system clipboard support
 
 ## Outcome

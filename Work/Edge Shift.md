@@ -34,13 +34,13 @@ most, and the project turned into a passion project. It was abandoned after abou
 ## What I built
 
 - A level editor with expanding possibilities for level design
-- Game, art, soundtrack and video (see the YouTube and SoundCloud links)
+- Game, art, soundtrack and video (see the [[YouTube]] and [[SoundCloud]] links)
 
 ## Outcome
 
 Abandoned. The game concept had a major flaw: not enough gameplay, and it was not very fun.
 
-The SoundCloud track linked above is the "STN - ZigZag" track from Save The Nord. The two games are otherwise
+The SoundCloud track linked above is the "STN - ZigZag" track from [[Save The Nord]]. The two games are otherwise
 unrelated.
 
 ## Notes

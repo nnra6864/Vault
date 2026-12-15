@@ -27,7 +27,7 @@ tags:
 
 ## Overview
 
-A Python automation script for collecting banana drops in the Steam game [Banana](https://store.steampowered.com/app/2923300/Banana/).
+A [[Python]] automation script for collecting banana drops in the [[Steam]] game [Banana](https://store.steampowered.com/app/2923300/Banana/).
 
 ## What I built
 
@@ -37,4 +37,4 @@ A Python automation script for collecting banana drops in the Steam game [Banana
 
 ## Outcome
 
-Published on GitHub with one release; worked as intended for automating banana collection.
+Published on [[GitHub]] with one release; worked as intended for automating banana collection.

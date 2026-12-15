@@ -30,7 +30,7 @@ tags:
 
 ## Overview
 
-A Unity editor tool made while I worked at [[Morpheus]] on the MorpheusZ open world game. It lets you edit the Unity
+A [[Unity]] editor tool made while I worked at [[Morpheus]] on the MorpheusZ open world game. It lets you edit the Unity
 Timeline using objects from the hierarchy and scene, along with their position, scale and properties.
 
 ## What I built
@@ -40,7 +40,7 @@ Timeline using objects from the hierarchy and scene, along with their position, 
 
 ## Technical highlights
 
-- Unity editor tooling in C#
+- [[Unity]] editor tooling in [[C#]]
 - 61 commits in about 2.5 weeks (2025-03-11 to 2025-03-28)
 
 ## Outcome

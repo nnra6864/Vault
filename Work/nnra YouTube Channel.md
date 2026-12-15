@@ -59,4 +59,4 @@ and links to its code and my website.
 
 ## Outcome
 
-Still in use for new projects. Its most viewed video is the Hyprglass wave distortion demo (552 views).
+Still in use for new projects. Its most viewed video is the [[Hyprglass]] wave distortion demo (552 views).

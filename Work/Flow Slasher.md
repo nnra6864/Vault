@@ -26,7 +26,7 @@ tags:
 
 ## Overview
 
-A rhythm slasher game built in Unity with C#.
+A rhythm slasher game built in [[Unity]] with [[C#]].
 
 ## Outcome
 

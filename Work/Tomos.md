@@ -24,7 +24,7 @@ tags:
 
 ## Overview
 
-An early attempt at a keyboard-first video cutter and transcoder written in Zig.
+An early attempt at a keyboard-first video cutter and transcoder written in [[Zig]].
 
 ## Outcome
 

@@ -34,7 +34,7 @@ tags:
 
 ## Overview
 
-BiggyStudios is the organization of my friend Kubanana. I am a member and contributed to most of his projects.
+BiggyStudios is the organization of my friend [[Kubanana]]. I am a member and contributed to most of his projects.
 
 ## What I built
 
@@ -44,7 +44,7 @@ BiggyStudios is the organization of my friend Kubanana. I am a member and contri
 - Heavy playtesting on all his projects and build scripts, over time
 - Small repos with my commits (3 each): Ball, Flyball, Moveball, Roughball, Smoothball and Vzme. All commits in them
   are mine
-- Pull requests to Kubanana's own repositories, listed below
+- Pull requests to [[Kubanana]]'s own repositories, listed below
 
 ## Pull requests
 
@@ -71,4 +71,4 @@ BiggyStudios is the organization of my friend Kubanana. I am a member and contri
 
 ## Outcome
 
-Nine merged PRs and ongoing work in the organization's Unity projects. I also made [[PortalShift]] with Kubanana.
+Nine merged PRs and ongoing work in the organization's [[Unity]] projects. I also made [[PortalShift]] with Kubanana.

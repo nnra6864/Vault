@@ -28,16 +28,16 @@ tags:
 
 ## Overview
 
-A CS:GO fragmovie created for the [2020 Spotlight Contest](https://gamesense.pub/forums/viewtopic.php?id=25650) hosted by [skeet.cc](https://www.skeet.cc)/[gamesense.pub](https://www.gamesense.pub). Follows an earlier attempt at the same song, [[Still Cold CSGO]].
+A [[CS:GO]] fragmovie created for the [2020 Spotlight Contest](https://gamesense.pub/forums/viewtopic.php?id=25650) hosted by [skeet.cc](https://www.skeet.cc)/[gamesense.pub](https://www.gamesense.pub). Follows an earlier attempt at the same song, [[Still Cold CSGO]].
 
 ## What I built
 
-- Recorded CS:GO clips with skeet.cc / gamesense.pub
-- Edited and composited the video in After Effects and Premiere Pro, and made the thumbnail in Photoshop
+- Recorded [[CS:GO]] clips with [[skeet.cc]] / [[gamesense.pub]]
+- Edited and composited the video in [[After Effects]] and [[Premiere Pro]], and made the thumbnail in [[Photoshop]]
 
 ## Outcome
 
-Published on YouTube and Odysee. Submitted to the 2020 Spotlight Contest (did not place in the top 10).
+Published on [[YouTube]] and [[Odysee]]. Submitted to the 2020 Spotlight Contest (did not place in the top 10).
 
 ## Notes
 

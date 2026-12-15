@@ -23,7 +23,7 @@ tags:
 
 ## Overview
 
-A minimal `ls` alternative written in Zig, planned to support `ls`-compatible output, customizable list columns, tree view, icons/colors, and an optional daemon.
+A minimal `ls` alternative written in [[Zig]], planned to support `ls`-compatible output, customizable list columns, tree view, icons/colors, and an optional daemon.
 
 ## Outcome
 

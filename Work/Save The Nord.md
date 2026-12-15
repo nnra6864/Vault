@@ -39,14 +39,14 @@ tags:
 
 ## Overview
 
-My first finished Unity project, made for RAF Challenge 2023 (RAF, Računarski fakultet, Belgrade; a competition for
+My first finished [[Unity]] project, made for RAF Challenge 2023 (RAF, Računarski fakultet, Belgrade; a competition for
 high-school students). The theme was ecological awareness. My design: you have to progress technologically and protect
 nature at the same pace, keeping the two in balance. Progress gives you more nature. Nature is needed to survive,
 lowers pollution and gives you resources for progress. Everything was original: custom assets, songs and SFX.
 
 ## What I built
 
-- The whole game: code, 3D assets, 2D art and the soundtrack (published on SoundCloud)
+- The whole game: code, 3D assets, 2D art and the soundtrack (published on [[SoundCloud]])
 - All the SFX and the music, free on [SoundCloud](https://soundcloud.com/nnra-820924319) (about 23 "STN - ..." SFX such
   as AxeHit, Fabricate, Plant, Refine and Win, plus "STN - At The Speed Of Force" and "STN - ZigZag"). The music was
   inspired by Tom Holkenborg's *At The Speed Of Force* and Clarx's *Zig Zag*

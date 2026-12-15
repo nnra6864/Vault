@@ -30,7 +30,7 @@ tags:
 
 ## Overview
 
-A C# desktop utility for sending emails from a list of sender accounts to a list of recipient addresses. Built for academic purposes and as a learning project.
+A [[C#]] desktop utility for sending emails from a list of sender accounts to a list of recipient addresses. Built for academic purposes and as a learning project.
 
 ## What I built
 
@@ -42,4 +42,4 @@ A C# desktop utility for sending emails from a list of sender accounts to a list
 
 ## Outcome
 
-Published on GitHub with one release.
+Published on [[GitHub]] with one release.

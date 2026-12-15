@@ -22,12 +22,12 @@ tags:
 
 ## Overview
 
-A YouTube channel a friend and I made for Geometry Dash content aimed at the Balkan community.
+A [[YouTube]] channel a friend and I made for [[Geometry Dash]] content aimed at the Balkan community.
 
 ## What I built
 
-Educational videos for the channel, made with my friend Plumman. It was meant to be like "CS Balkan" by Ljuba, but for
-Geometry Dash. I put a lot of work into them.
+Educational videos for the channel, made with my friend [[Plumman]]. It was meant to be like "CS Balkan" by Ljuba, but for
+[[Geometry Dash]]. I put a lot of work into them.
 
 - I clearly remember making a polished tutorial on the "dominator effect" (the rainbow line that changes colour), with
   a timelapse and a showcase

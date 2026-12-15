@@ -40,7 +40,7 @@ tags:
 
 ## Overview
 
-The GitHub organization and game studio under which I publish my game projects. Its repositories include an
+The [[GitHub]] organization and game studio under which I publish my game projects. Its repositories include an
 "About us" profile repo (May 2024) and the studio website, [nnstdios.com](https://nnstdios.com).
 
 ## Projects
@@ -50,16 +50,16 @@ The GitHub organization and game studio under which I publish my game projects. 
 
 ## Team and role
 
-I co-founded the studio with Kubanana ([[BiggyStudios]]). I am now the leader because he has been inactive for a few
-years. We worked together daily at first, then it fell apart. Later my brother Trowee and eldrejko (a friend from uni)
+I co-founded the studio with [[Kubanana]] ([[BiggyStudios]]). I am now the leader because he has been inactive for a few
+years. We worked together daily at first, then it fell apart. Later my brother [[Trowee]] and [[eldrejko]] (a friend from [[Metropolitan University|uni]])
 joined, and we occasionally do things together. My roles across the studio: co-founder, lead developer, modeller,
 artist and generalist. I lead [[Katana]].
 
 ## Website
 
-NnStdiosSite is a React, Vite and Tailwind v4 site with shadcn/ui, Motion animations, Lenis smooth scrolling and a
+NnStdiosSite is a [[React]], [[Vite]] and [[Tailwind]] v4 site with shadcn/ui, Motion animations, Lenis smooth scrolling and a
 3D hero scene in React Three Fiber. It is available in Serbian, English, Polish and Russian. Content for games and team lives in
-typed content files, images are JPEG XL, and it is deployed with Podman on my server. Trowee made 14 of its 17 commits and I made 3.
+typed content files, images are JPEG XL, and it is deployed with [[Podman]] on my server. [[Trowee]] made 14 of its 17 commits and I made 3.
 
 ## Notes
 

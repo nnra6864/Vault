@@ -27,13 +27,13 @@ tags:
 
 ## Overview
 
-A CS:GO HvH edit made from clips recorded using skeet.cc / gamesense.pub.
+A [[CS:GO]] HvH edit made from clips recorded using [[Skeet|skeet.cc]] / gamesense.pub.
 
 ## What I built
 
-- Gathered and recorded HvH clips in CS:GO using Skeet
-- Edited the clips in Premiere Pro
+- Gathered and recorded HvH clips in [[CS:GO]] using [[Skeet]]
+- Edited the clips in [[Premiere Pro]]
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and [[Odysee]].

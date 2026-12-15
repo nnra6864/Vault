@@ -31,11 +31,11 @@ tags:
 
 ## Overview
 
-A 1.5-minute CS:GO fragmovie set to *Flawless* by Tristam, released two days after [[Guardian CSGO]] and featuring the same group of friends.
+A 1.5-minute [[CS:GO]] fragmovie set to *Flawless* by Tristam, released two days after [[Guardian CSGO]] and featuring the same group of friends.
 
 ## What I built
 
-- Recorded and picked the CS:GO clips
+- Recorded and picked the [[CS:GO]] clips
 - Edited the video and synced it to *Flawless* by Tristam
 
 ## Outcome

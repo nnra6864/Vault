@@ -30,12 +30,12 @@ tags:
 
 ## Overview
 
-Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless Podman). I took the official Mumble compose
+Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless [[Podman]]). I took the official Mumble compose
 file, adjusted it for Podman and made it as minimal and efficient as possible.
 
 ## Technical highlights
 
-- Switched to passt for minimal latency and overhead
+- Switched to [[passt]] for minimal latency and overhead
 - Behind [[Angie]]
 
 ## Outcome

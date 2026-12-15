@@ -30,11 +30,11 @@ tags:
 
 ## Overview
 
-A 56-second preview of a CS:GO frag movie named *Infected Strike*. Only the preview was uploaded; there is no full video on the channel.
+A 56-second preview of a [[CS:GO]] frag movie named *Infected Strike*. Only the preview was uploaded; there is no full video on the channel.
 
 ## What I built
 
-- Recorded and picked the CS:GO clips
+- Recorded and picked the [[CS:GO]] clips
 - Edited the video and synced it to the music
 
 ## Outcome

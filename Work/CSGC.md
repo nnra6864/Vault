@@ -24,7 +24,7 @@ tags:
 
 ## Overview
 
-Counter Strike Global Customization (CS:GO Global Customizations): a planned tool to customize CS:GO in one place
+Counter Strike Global Customization ([[CS:GO]] Global Customizations): a planned tool to customize CS:GO in one place
 (replace the intro easily, change the font, everything you can customize). Only a private repository with three commits
 (2023-07-30) and a planning note exist.
 
@@ -40,4 +40,4 @@ The planned approach was replacing video files in `csgo/panorama`: back up the e
 the chosen video over it. The same mechanism would cover the menu background. The README suggested WebM Converter for
 preparing videos.
 
-I dropped it when CS2 came out.
+I dropped it when [[CS2]] came out.

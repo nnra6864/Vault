@@ -18,5 +18,5 @@ tags:
 
 ## Overview
 
-A Windows Forms (WinForms) app in C# with some UI, from around 2023-01-14 (the date of the screenshot). I never
+A Windows Forms (WinForms) app in [[C#]] with some UI, from around 2023-01-14 (the date of the screenshot). I never
 finished it.

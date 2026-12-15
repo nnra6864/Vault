@@ -26,7 +26,7 @@ tags:
 
 ## Overview
 
-A 66-second edit of the game Zula Europe, titled "Zula Europe - GOOBA", made for a YouTuber, aki (@aki0239), and
+A 66-second edit of the game [[Zula Europe]], titled "Zula Europe - GOOBA", made for a YouTuber, aki (@aki0239), and
 uploaded to his channel on 2020-06-15. The description credits me as the editor.
 
 ## Outcome

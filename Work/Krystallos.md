@@ -38,9 +38,9 @@ Krystallos (*κρύσταλλος*, ice) is the main theme for [[Kosm]], hosted 
 
 ## What I built
 
-- **`krystallos`:** Plain-data `kosm_look.Look` definitions (`look` for dark, `light_look` with hues 0.12 darker in OKLCH lightness) using a deep blue-black (`#041c26`) and ice-white (`#a3c5cc` / `#d8ecf1`) palette, blue/cyan accents, alpha `0.5` translucency, Maple Mono NFP at size 13, 2 px borders, rounded corners, and shadow/glow/blur parameters
-- **`krystallos_base`:** Per-app overrides on top of `kosm_base` for Hyprland (borders, unfocused dim, frost blur, motion blur, wobbly windows), kitty, Ghostty, Zen, foot, Equibop, AdwSteamGtk, hyprtoolkit, GTK, KDE, qt6ct/qt5ct, Counter-Strike, and Blender
-- **`krystallos_zig`:** A Zig port of the look and `kosm_base` configuration used as an example for comparing languages (while the Lua version is the one in active use)
+- **`krystallos`:** Plain-data `kosm_look.Look` definitions (`look` for dark, `light_look` with hues 0.12 darker in [[OKLCH]] lightness) using a deep blue-black (`#041c26`) and ice-white (`#a3c5cc` / `#d8ecf1`) palette, blue/cyan accents, alpha `0.5` translucency, [[Maple Font Build|Maple Mono NFP]] at size 13, 2 px borders, rounded corners, and shadow/glow/blur parameters
+- **`krystallos_base`:** Per-app overrides on top of `kosm_base` for [[Hyprland]] (borders, unfocused dim, frost blur, motion blur, wobbly windows), kitty, Ghostty, Zen, foot, Equibop, AdwSteamGtk, hyprtoolkit, GTK, KDE, qt6ct/qt5ct, [[Counter-Strike]], and [[Blender]]
+- **`krystallos_zig`:** A [[Zig]] port of the look and `kosm_base` configuration used as an example for comparing languages (while the [[Lua]] version is the one in active use)
 
 ## Outcome
 

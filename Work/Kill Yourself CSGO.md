@@ -25,15 +25,15 @@ tags:
 
 ## Overview
 
-A CS:GO fragmovie recorded with Skeet and edited in Premiere Pro.
+A [[CS:GO]] fragmovie recorded with [[Skeet]] and edited in [[Premiere Pro]].
 
 ## What I built
 
-Recorded the clips, edited and synced them with effects in Premiere Pro, and made the thumbnail in Photoshop.
+Recorded the clips, edited and synced them with effects in [[Premiere Pro]], and made the thumbnail in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and [[Odysee]].
 
 ## Notes
 

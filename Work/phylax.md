@@ -45,24 +45,24 @@ tags:
 
 ## Overview
 
-A Linux server vulnerability scanner in Python 3.11+ (standard library only) with LLM-assisted triage. Named from Greek *phylax* (φύλαξ, guard/watchman). It inspects the host, running containers, and front-facing web servers, then uses an LLM to determine which findings actually apply to the machine and how to address them.
+A [[Linux]] server vulnerability scanner in [[Python]] 3.11+ (standard library only) with LLM-assisted triage. Named from Greek *phylax* (φύλαξ, guard/watchman). It inspects the host, running containers, and front-facing web servers, then uses an LLM to determine which findings actually apply to the machine and how to address them.
 
 ## What I built
 
-- Auto-discovery across Arch, Debian/Ubuntu, Fedora/RHEL, openSUSE, and Alpine (`/etc/os-release`)
-- Host package CVE checks (`trivy`, `arch-audit`), pending update checks, AUR version comparison, and upstream version checks for web servers (Angie, nginx, Caddy, Traefik, Apache, HAProxy) and OpenSSH
-- Container image vulnerability scanning (`trivy --scanners vuln` across Podman and Docker), listening socket/port/service inspection (`ss`, `systemctl`), and `sshd` login setting extraction
+- Auto-discovery across [[Arch Linux|Arch]], Debian/Ubuntu, Fedora/RHEL, openSUSE, and [[Alpine]] (`/etc/os-release`)
+- Host package CVE checks (`trivy`, `arch-audit`), pending update checks, AUR version comparison, and upstream version checks for web servers ([[Angie]], [[NGINX|nginx]], Caddy, Traefik, Apache, HAProxy) and OpenSSH
+- Container image vulnerability scanning (`trivy --scanners vuln` across [[Podman]] and [[Docker]]), listening socket/port/service inspection (`ss`, `systemctl`), and `sshd` login setting extraction
 - LLM triage via `claude -p` (restricted to `WebFetch`/`WebSearch`, no file or command access) with optional Markdown context files and provider switching (`claude`, `glm`)
 - CLI modes (`--no-llm`, `--dry-run`, `--skip-images`, `-p`), lock serialization for `trivy`'s cache, and weekly alert integration via [[sema]]
 
 ## Technical highlights
 
-- Zero external Python dependencies (Python 3.11+ standard library only)
+- Zero external [[Python]] dependencies (Python 3.11+ standard library only)
 - Filters out secrets and sensitive data before triage (runs `trivy` with `--scanners vuln` and extracts only boolean `sshd` switches)
 
 ## Outcome
 
-Running on the author's [[Homelab]] server, triggered weekly by [[sema]] to report actionable findings to Matrix.
+Running on the author's [[Homelab]] server, triggered weekly by [[sema]] to report actionable findings to [[Matrix]].
 
 ## AI use
 

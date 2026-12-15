@@ -46,19 +46,19 @@ tags:
 
 ## Overview
 
-A Podman container setup built from scratch for hosting Counter-Strike 1.6 servers using `pasta`, ReHLDS, ReGameDLL, Metamod-R, AMX Mod X and ReAPI, with [[goldsrc-demo-tools]] and plugins pulled in as submodules.
+A [[Podman]] container setup built from scratch for hosting [[Counter-Strike|Counter-Strike 1.6]] servers using `pasta`, [[ReHLDS]], [[ReGameDLL]], [[Metamod-R]], [[AMX Mod X]] and [[ReAPI]], with [[goldsrc-demo-tools]] and plugins pulled in as submodules.
 
 ## What I built
 
-- Multi-stage `Dockerfile` building ReHLDS, ReGameDLL, Metamod-R, AMX Mod X, ReAPI, custom plugins and [[goldsrc-demo-tools]]
+- Multi-stage `Dockerfile` building [[ReHLDS]], [[ReGameDLL]], [[Metamod-R]], [[AMX Mod X]], [[ReAPI]], custom plugins and [[goldsrc-demo-tools]]
 - Layered configuration via `presets/defaults.env`, `presets/competitive.env` (5v5 with 10 players, HLTV and `.mka` voice recording with T/CT tracks) and gitignored `compose.override.yaml`
-- `./server` helper script (`up`, `update`) that tags long-lived cache stages (`localhost/counter-strike-cache:steam` and `:demo-tools`) so `podman image prune` does not trigger re-downloading CS via SteamCMD
+- `./server` helper script (`up`, `update`) that tags long-lived cache stages (`localhost/counter-strike-cache:steam` and `:demo-tools`) so `podman image prune` does not trigger re-downloading CS via [[SteamCMD]]
 
 ## Technical highlights
 
-- Rootless Podman networking with `passt` (`pasta`)
+- Rootless [[Podman]] networking with `passt` (`pasta`)
 - Relative submodule layout compatible with both GitHub and self-hosted mirrors
 
 ## Outcome
 
-Active on GitHub with 95 commits and 1 star; used to host my CS 1.6 servers ([[Counter-Strike Servers]]).
+Active on [[GitHub]] with 95 commits and 1 star; used to host my CS 1.6 servers ([[Counter-Strike Servers]]).

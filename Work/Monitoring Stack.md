@@ -34,14 +34,14 @@ tags:
 
 ## Overview
 
-Monitoring for my self-hosted server Ergasterion (rootless Podman, see [[Homelab]]). The stack is reachable only
+Monitoring for my self-hosted server Ergasterion (rootless [[Podman]], see [[Homelab]]). The stack is reachable only
 behind [[NetBird]], with [[Angie]] in front.
 
 ## What I built
 
-- My own Podman compose file, based on the official docs, for Prometheus, Grafana, Loki, Alloy and Prometheus Node Exporter
+- My own [[Podman]] compose file, based on the official docs, for [[Prometheus]], [[Grafana]], [[Loki]], Alloy and Prometheus Node Exporter
 - A custom Grafana graph for monitoring the logs of all containers
-- A public guide written from the setup: [[Prometheus and Grafana setup]], covering Prometheus, Grafana and Node Exporter with Podman, plus adding Linux and Windows machines
+- A public guide written from the setup: [[Prometheus and Grafana setup]], covering Prometheus, Grafana and Node Exporter with Podman, plus adding [[Linux]] and [[Windows]] machines
 
 ## Outcome
 

@@ -22,7 +22,7 @@ tags:
 
 ## Overview
 
-A 2-day hackathon where middle-school students made games in Unity, organised at [[Metropolitan University]]. I was a
+A 2-day hackathon where middle-school students made games in [[Unity]], organised at [[Metropolitan University]]. I was a
 helper and mentor.
 
 ## What I did

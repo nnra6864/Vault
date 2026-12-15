@@ -25,13 +25,13 @@ tags:
 
 ## Overview
 
-A free shader on the Unity Asset Store, published under the publisher name "nnra". It produces a glowing, neon fill
+A free [[shader]] on the [[Unity]] Asset Store, published under the publisher name "nnra". It produces a glowing, neon fill
 effect. It came out of [[PvZ Remake|Essencia]].
 
 ## Technical highlights
 
 - Version 1.0.0, released 2023-08-28
-- Made for Unity 2022.3.4, URP only
+- Made for [[Unity]] 2022.3.4, URP only
 - Package size 49.7 KB
 
 ## Outcome

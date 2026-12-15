@@ -26,8 +26,8 @@ tags:
 
 ## Overview
 
-A free pack for zBot, a Geometry Dash bot. It covers all official levels, map packs and gauntlets. I released it
-with a 2-minute showcase video that linked to the download (Google Drive and other mirrors) and the zBot Discord.
+A free pack for zBot, a [[Geometry Dash]] bot. It covers all official levels, map packs and gauntlets. I released it
+with a 2-minute showcase video that linked to the download ([[Google Drive]] and other mirrors) and the zBot [[Discord]].
 
 ## What I built
 

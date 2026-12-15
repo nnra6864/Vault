@@ -28,7 +28,7 @@ tags:
 
 ## Overview
 
-Contributions to [zlist](https://github.com/here-Leslie-Lau/zlist), a modern `ls` alternative written in Zig. I became
+Contributions to [zlist](https://github.com/here-Leslie-Lau/zlist), a modern `ls` alternative written in [[Zig]]. I became
 a major contributor with nine feature PRs between July and December 2026. Related: [[lz]].
 
 ## Pull requests

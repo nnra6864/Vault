@@ -21,7 +21,7 @@ tags:
 
 ## Overview
 
-A personal fork of custom cursor shaders for the Ghostty terminal, modified with personal changes.
+A personal fork of custom cursor [[shader|shaders]] for the [[Ghostty]] terminal, modified with personal changes.
 
 ## Outcome
 

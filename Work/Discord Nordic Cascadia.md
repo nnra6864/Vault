@@ -28,7 +28,7 @@ tags:
 
 ## Overview
 
-A Discord theme using the [Nord](https://www.nordtheme.com/) palette. It is a fork of the Nordic BetterDiscord theme,
+A [[Discord]] theme using the [Nord](https://www.nordtheme.com/) palette. It is a fork of the Nordic [[BetterDiscord]] theme,
 and the main difference from upstream is a different font (Cascadia).
 
 ## What I built

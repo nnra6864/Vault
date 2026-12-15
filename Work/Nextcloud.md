@@ -36,13 +36,13 @@ tags:
 
 ## Overview
 
-Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless Podman). I stitched together a custom
-Podman compose file that mostly keeps the defaults but uses Valkey in place of Redis and [[Angie]] in place of NGINX.
+Part of my self-hosted [[Homelab]] on the server Ergasterion (rootless [[Podman]]). I stitched together a custom
+Podman compose file that mostly keeps the defaults but uses [[Valkey]] in place of [[Redis]] and [[Angie]] in place of [[NGINX]].
 
 ## What I built
 
-- Nextcloud with a cron container, [[Postgres]] as database, Valkey as cache and Collabora for document editing
-- A dedicated ZFS dataset with a 1M record size for its data
+- Nextcloud with a cron container, [[Postgres]] as database, [[Valkey]] as cache and [[Collabora]] for document editing
+- A dedicated [[ZFS]] dataset with a 1M record size for its data
 - Contacts sync to Android through [[DAVX5]]
 
 ## Outcome

@@ -33,14 +33,14 @@ tags:
 
 ## Overview
 
-A Python 3.11+ utility script for declaratively mirroring repositories and entire users or organizations from Git platforms (GitHub, GitLab, Forgejo/Codeberg, and generic Git/cgit URLs) into [[Forgejo]].
+A [[Python]] 3.11+ utility script for declaratively mirroring repositories and entire users or organizations from Git platforms ([[GitHub]], [[GitLab]], Forgejo/[[Codeberg]], and generic Git/cgit URLs) into [[Forgejo]].
 
 ## What I built
 
-- TOML-based configuration (`~/.config/declarative-forgejo-mirrors/config.toml`) supporting multiple target Forgejo servers
+- TOML-based configuration (`~/.config/declarative-forgejo-mirrors/config.toml`) supporting multiple target [[Forgejo]] servers
 - Mirroring of individual repos, full user accounts and organizations into matching Forgejo orgs (`owner/repo`) so relative submodule URLs stay compatible across providers
 - Per-mirror and global options for sync `interval`, `rescan`, `forks`, `archived`, `actions`, custom `org` / `name`, and wildcard `exclude` patterns
-- Token management via Secret Service keyring (KeePassXC, GNOME Keyring, KWallet) with `chmod 600` file fallback for headless servers, plus optional read-only source API tokens
+- Token management via Secret Service keyring ([[KeePassXC]], [[GNOME Keyring]], [[KWallet]]) with `chmod 600` file fallback for headless servers, plus optional read-only source API tokens
 
 ## Technical highlights
 
@@ -53,7 +53,7 @@ Used to maintain mirrors on my self-hosted [[Forgejo]] instance (`git.nnstdios.c
 
 ## AI use
 
-Built with Claude for personal use, under my design and direction.
+Built with [[Claude]] for personal use, under my design and direction.
 
 ## Notes
 

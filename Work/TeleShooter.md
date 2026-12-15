@@ -45,17 +45,17 @@ tags:
 
 ## Overview
 
-A 2D platformer built around the idea of portals. The repository description says the idea came from watching a game jam.
+A 2D platformer built around the idea of portals. The repository description says the idea came from watching a [[game jam]].
 
 ## What I built
 
 - Physics-based movement with several mechanics, including wall jumping and weapon knockback
 - My first enemy AI
-- Music, tracked in a SoundCloud set, and a gameplay video
+- Music, tracked in a [[SoundCloud]] set, and a gameplay video
 
 ## Technical highlights
 
-- Unity project in C# with custom shaders (ShaderLab and HLSL)
+- [[Unity]] project in [[C#]] with custom [[shader|shaders]] ([[ShaderLab]] and [[HLSL]])
 - 20 commits in the main repo: 16 mine, 4 from a second contributor
 
 ## Outcome

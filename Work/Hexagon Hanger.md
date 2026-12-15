@@ -24,11 +24,11 @@ tags:
 
 ## Overview
 
-A simple hexagonal hanger built in Blender using Geometry Nodes, designed to be customizable through Modifier Properties.
+A simple hexagonal hanger built in [[Blender]] using [[Geometry Nodes]], designed to be customizable through Modifier Properties.
 
 ## What I built
 
-- Procedural hexagonal hanger model in Blender Geometry Nodes with exposed modifier parameters.
+- Procedural hexagonal hanger model in [[Blender]] [[Geometry Nodes]] with exposed modifier parameters.
 
 ## Outcome
 

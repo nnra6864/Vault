@@ -20,7 +20,7 @@ tags:
 
 ## Overview
 
-Created several 3D assets and materials in Blender for unfinished Roblox games by Skyward Software.
+Created several 3D assets and materials in [[Blender]] for unfinished [[Roblox]] games by Skyward Software.
 
 ## What I built
 

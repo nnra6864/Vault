@@ -26,7 +26,7 @@ tags:
 
 ## Overview
 
-A 75-mod Minecraft modpack for Fabric 1.20.1 (loader 0.15.11) built around a snowy, Nordic theme. Managed with Prism Launcher and already partly migrated to packwiz (`.pw.toml` per mod).
+A 75-mod [[Minecraft]] modpack for [[Fabric]] 1.20.1 (loader 0.15.11) built around a snowy, Nordic theme. Managed with [[Prism Launcher]] and already partly migrated to [[packwiz]] (`.pw.toml` per mod).
 
 ## What I built
 
@@ -38,4 +38,4 @@ A 75-mod Minecraft modpack for Fabric 1.20.1 (loader 0.15.11) built around a sno
 
 ## Outcome
 
-Recorded an unlisted showcase video in March 2024. A newer version built fully on packwiz is planned; followed later by another modpack, [[NnSurvival]].
+Recorded an unlisted showcase video in March 2024. A newer version built fully on [[packwiz]] is planned; followed later by another modpack, [[NnSurvival]].

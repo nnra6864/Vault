@@ -26,7 +26,7 @@ tags:
 
 ## Overview
 
-Easing functions for Unity, forked from the public [EasingFunctions](https://gist.github.com/cjddmut/d789b9eb78216998e95c) gist.
+Easing functions for [[Unity]], forked from the public [EasingFunctions](https://gist.github.com/cjddmut/d789b9eb78216998e95c) gist.
 I use it actively in my Unity work.
 
 ## What I built

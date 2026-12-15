@@ -35,13 +35,13 @@ tags:
 
 ## Overview
 
-A reusable Unity package containing TextMeshPro font assets and text utility scripts.
+A reusable [[Unity]] package containing [[TextMeshPro]] font assets and text utility scripts.
 
 ## What I built
 
-- Bundled TextMeshPro font assets
+- Bundled [[TextMeshPro]] font assets
 - Text utility scripts including `SystemFont`
 
 ## Outcome
 
-Published on GitHub and actively used across my Unity projects.
+Published on [[GitHub]] and actively used across my [[Unity]] projects.

@@ -30,12 +30,12 @@ tags:
 
 ## Overview
 
-A tab UI system for Unity, built as a submodule depending on [[NnUnityUtils]] (`NnUtils`).
+A tab UI system for [[Unity]], built as a submodule depending on [[NnUnityUtils]] (`NnUtils`).
 
 ## What I built
 
-- C# tab management system for Unity UIs, designed to be extended on top of `NnUtils`
+- [[C#]] tab management system for [[Unity]] UIs, designed to be extended on top of `NnUtils`
 
 ## Outcome
 
-Actively used as part of the `NnUtils` Unity utility ecosystem.
+Actively used as part of the `NnUtils` [[Unity]] utility ecosystem.

@@ -31,14 +31,14 @@ tags:
 
 ## Overview
 
-A self-hosted Matrix homeserver running Tuwunel on my server Ergasterion (rootless Podman, see [[Homelab]]), behind
+A self-hosted [[Matrix]] homeserver running Tuwunel on my server Ergasterion (rootless [[Podman]], see [[Homelab]]), behind
 [[Angie]].
 
 ## What I built
 
 - Took the official compose file, adjusted it for Podman and made it as minimal and efficient as possible
 - Set up the mautrix-discord, mautrix-telegram and mautrix-whatsapp bridges
-- A room for the [[NnSurvival]] Minecraft server, bridged from Matrix to Discord, Telegram and WhatsApp
+- A room for the [[NnSurvival]] [[Minecraft]] server, bridged from [[Matrix]] to [[Discord]], [[Telegram]] and [[WhatsApp]]
 - Live git commit notifications in that room via webhooks
 
 ## Outcome

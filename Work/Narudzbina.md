@@ -30,17 +30,17 @@ tags:
 
 ## Overview
 
-One of the author's first C# Windows Forms applications, built in 2022 for a 3rd-year middle school assignment to learn sending emails with C# and SMTP. Later uploaded to GitHub in April 2024.
+One of the author's first [[C#]] [[Windows Forms]] applications, built in 2022 for a 3rd-year middle school assignment to learn sending emails with C# and SMTP. Later uploaded to GitHub in April 2024.
 
 ## What I built
 
-- Windows Forms UI (`Porudzbina` and `Poruci` forms) reading items from `Menu.txt` via a `Jela` class
-- Email sending over SMTP
+- [[Windows Forms]] UI (`Porudzbina` and `Poruci` forms) reading items from `Menu.txt` via a `Jela` class
+- Email sending over [[SMTP]]
 
 ## Outcome
 
-Completed for the school assignment, demonstrated in an unlisted YouTube video, and later published on GitHub.
+Completed for the school assignment, demonstrated in an unlisted [[YouTube]] video, and later published on [[GitHub]].
 
 ## Notes
 
-One of my first Windows Forms Apps programs, made for a middle school assignment in the 3rd year to learn how to send emails via C# and SMTP.
+One of my first [[Windows Forms]] Apps programs, made for a middle school assignment in the 3rd year to learn how to send emails via [[C#]] and [[SMTP]].

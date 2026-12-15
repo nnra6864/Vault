@@ -16,6 +16,6 @@ tags:
 
 ## Overview
 
-A Unity rhythm game idea built around a spinner. The concept screenshot is from around 2023-08-02 (approximate). I
+A [[Unity]] rhythm game idea built around a spinner. The concept screenshot is from around 2023-08-02 (approximate). I
 scrapped it fast and am not happy with the prototype. My only note on it is a list of settings to add as triggers:
 spinner size, spinner sphere size, background color and spinner spin speed.

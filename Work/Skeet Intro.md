@@ -19,8 +19,8 @@ tags:
 
 ## Overview
 
-An intro made for [skeet.cc](https://www.skeet.cc)/[gamesense.pub](https://www.gamesense.pub) in After Effects.
+An intro made for [skeet.cc](https://www.skeet.cc)/[gamesense.pub](https://www.gamesense.pub) in [[After Effects]].
 
 ## Outcome
 
-Published on YouTube.
+Published on [[YouTube]].

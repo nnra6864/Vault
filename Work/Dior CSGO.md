@@ -25,12 +25,12 @@ tags:
 
 ## Overview
 
-The first CS:GO edit with clips gathered using [skeet.cc](https://www.skeet.cc) / [gamesense.pub](https://www.gamesense.pub).
+The first [[CS:GO]] edit with clips gathered using [skeet.cc](https://www.skeet.cc) / [gamesense.pub](https://www.gamesense.pub).
 
 ## What I built
 
-- Gathered and recorded CS:GO clips, edited them in Premiere Pro, and created assets in Photoshop.
+- Gathered and recorded [[CS:GO]] clips, edited them in [[Premiere Pro]], and created assets in [[Photoshop]].
 
 ## Outcome
 
-Published on YouTube and Odysee.
+Published on [[YouTube]] and Odysee.

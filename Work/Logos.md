@@ -20,7 +20,7 @@ tags:
 
 ## Overview
 
-Custom 3D logos for Unity and Blender, modeled and animated in a continuous loop in [[Blender]].
+Custom 3D logos for [[Unity]] and Blender, modeled and animated in a continuous loop in [[Blender]].
 
 ## Outcome
 

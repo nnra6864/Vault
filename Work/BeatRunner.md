@@ -33,9 +33,9 @@ tags:
 ## Overview
 
 A multiplayer movement game developed under [[NnStdios]]. The private repository has 43 commits, 15 of them mine and
-28 by Kubanana, between 2024-05-30 and 2024-06-30.
+28 by [[Kubanana]], between 2024-05-30 and 2024-06-30.
 
-It is Kubanana's game ([[BiggyStudios]] / [[NnStdios]]), built in Unity.
+It is Kubanana's game ([[BiggyStudios]] / [[NnStdios]]), built in [[Unity]].
 
 ## What I built
 

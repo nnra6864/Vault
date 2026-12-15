@@ -26,7 +26,7 @@ tags:
 
 ## Overview
 
-Helping other users in the Hyprland community (Discord). I have sent more than 3000 messages there and hold the
+Helping other users in the [[Hyprland]] community ([[Discord]]). I have sent more than 3000 messages there and hold the
 "Active AF" role.
 
 ## Outcome
@@ -35,5 +35,5 @@ Helping other users in the Hyprland community (Discord). I have sent more than 3
 
 ## Notes
 
-I have helped countless people and received help myself. I have been active there since the Tumbleweed days
-(2023-08) until now, a bit less lately since moving away from Discord.
+I have helped countless people and received help myself. I have been active there since the [[openSUSE Tumbleweed|Tumbleweed]] days
+(2023-08) until now, a bit less lately since moving away from [[Discord]].

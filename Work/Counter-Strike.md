@@ -52,8 +52,8 @@ Counter-Strike is the game I have played the most. Hours by version:
 |---|---|---|
 | CS 1.6 | 1000+ (about as many more on a non-Steam copy) | Admin on several zombie servers; personally knew and helped zombie server owners; host my own server (NnCompetitive) |
 | CS: Source | 500+ | Many trickshots and bhops in the little time I played |
-| CS:GO | 5000+ | Highest rank Legendary Eagle Master, Global Elite with skeet |
-| CS2 | 1000+ | Highest Elo 20000+ |
+| [[CS:GO]] | 5000+ | Highest rank Legendary Eagle Master, Global Elite with [[Skeet|skeet]] |
+| [[CS2]] | 1000+ | Highest Elo 20000+ |
 
 ## What I made
 
@@ -62,4 +62,4 @@ Counter-Strike is the game I have played the most. Hours by version:
 - Video edits: [[Still Cold CSGO]], [[Dior CSGO]], [[Flicc CSGO]], [[Crash Dummy CSGO]], [[Careless CSGO]], [[Mary Jane CSGO]],
   [[Clockwork Demon CSGO]], [[Kill Yourself CSGO]], [[Insomnia CSGO]], [[Invincible CSGO]], [[One Taste CSGO]], [[Guardian CSGO]], [[Flawless CSGO]], [[Infected Strike CSGO]], [[Sentiment CSGO]], [[Corona CSGO]],
   [[Control CSGO]] and [[CSGO to Unreal]]
-- An unfinished idea for a CS:GO customization tool that would swap the startup intro and menu background video, change fonts and text colors, and save presets
+- An unfinished idea for a [[CS:GO]] customization tool that would swap the startup intro and menu background video, change fonts and text colors, and save presets

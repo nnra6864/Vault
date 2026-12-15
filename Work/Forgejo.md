@@ -33,8 +33,8 @@ tags:
 
 ## Overview
 
-The git server for my [[Homelab]] (server "Ergasterion"), reachable at git.nnstdios.com. It runs in rootless Podman
-behind Angie.
+The git server for my [[Homelab]] (server "Ergasterion"), reachable at git.nnstdios.com. It runs in rootless [[Podman]]
+behind [[Angie]].
 
 ## What I built
 

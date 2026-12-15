@@ -40,13 +40,13 @@ tags:
 
 ## Overview
 
-Host-side alerts sent to a Matrix room, for the things that must never be missed. ZFS faults, dying drives,
+Host-side alerts sent to a [[Matrix]] room, for the things that must never be missed. [[ZFS]] faults, dying drives,
 failed services and SSH logins go straight to Matrix, with no containers involved. The name is Greek
 *sema* (σῆμα), "signal". It is made for personal use and runs on my server ([[Homelab]]).
 
 ## What I built
 
-- `zed` module: ZFS disk faults, degraded pools, data errors and scrub results
+- `zed` module: [[ZFS]] disk faults, degraded pools, data errors and scrub results
 - `smartd` module: failing drives, failed and scheduled SMART self-tests
 - `onfailure` module: alert when any system service fails
 - `smart` module: SMART metrics written for node_exporter
@@ -56,7 +56,7 @@ failed services and SSH logins go straight to Matrix, with no containers involve
 
 ## Technical highlights
 
-- Python 3.11+, standard library only
+- [[Python]] 3.11+, standard library only
 - Hooks into existing system pieces (ZED, smartd, systemd drop-ins, nftables) instead of running a daemon in a container
 - Urgent alerts can ping `@room`, a user ID or nobody
 

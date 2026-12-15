@@ -27,7 +27,7 @@ tags:
 
 ## Overview
 
-A short-lived C# shooter prototype under [[NnStdios]], with contributions from Trowee.
+A short-lived [[C#]] shooter prototype under [[NnStdios]], with contributions from [[Trowee]].
 
 ## Outcome
 

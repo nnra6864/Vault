@@ -28,14 +28,14 @@ tags:
 
 ## Overview
 
-Bug fixes, API compatibility ports for Unity 6.4, 6.5, 6.7, and Unity 7, and editor feature additions across open-source Unity packages.
+Bug fixes, API compatibility ports for [[Unity]] 6.4, 6.5, 6.7, and Unity 7, and editor feature additions across open-source Unity packages.
 
 ## Pull requests
 
 ### Artifice Toolkit (`AbZorbaGames/artificetoolkit`, 3 merged)
 
 - [Validate Input Attribute](https://github.com/AbZorbaGames/artificetoolkit/pull/39) (+610/−33, 2025-05): implemented `[ValidateInput]` attribute with field, property, and method conditions
-- [6.5 Fixes](https://github.com/AbZorbaGames/artificetoolkit/pull/210) (+42/−10, 2026-04): Unity 6.5 `EntityId` compatibility
+- [6.5 Fixes](https://github.com/AbZorbaGames/artificetoolkit/pull/210) (+42/−10, 2026-04): [[Unity]] 6.5 `EntityId` compatibility
 - [V7 fixes](https://github.com/AbZorbaGames/artificetoolkit/pull/237) (+787/−164, 2026-12): fixes for Unity 7 errors
 
 ### Mulligan Renamer (`redbluegames/unity-mulligan-renamer`, 3 merged)
@@ -79,4 +79,4 @@ Bug fixes, API compatibility ports for Unity 6.4, 6.5, 6.7, and Unity 7, and edi
 
 ## Outcome
 
-24 pull requests merged across 17 repositories (plus 3 open PRs), keeping widely used Unity editor and runtime packages compatible with Unity 6.4–6.7 and Unity 7, alongside a custom fork of [OpenFracture](https://github.com/nnra6864/OpenFracture) (13 commits, 2025-06).
+24 pull requests merged across 17 repositories (plus 3 open PRs), keeping widely used [[Unity]] editor and runtime packages compatible with Unity 6.4–6.7 and Unity 7, alongside a custom fork of [OpenFracture](https://github.com/nnra6864/OpenFracture) (13 commits, 2025-06).

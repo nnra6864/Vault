@@ -39,20 +39,20 @@ tags:
 
 ## Overview
 
-A chat client for Matrix, Discord and Mumble, and possibly more later. The name is Greek *zeux* (ζευξ), a stem
+A chat client for [[Matrix]], [[Discord]] and [[Mumble]], and possibly more later. The name is Greek *zeux* (ζευξ), a stem
 meaning "joining". It is an early work in progress and the repository is private until it is ready. It already
 works and is my daily driver; the Discord part is not ready.
 
-Trowee and I work on it equally. I came up with the idea and he wanted the same thing. Whoever wants a feature
+[[Trowee]] and I work on it equally. I came up with the idea and he wanted the same thing. Whoever wants a feature
 implements it. I did most of the design work; he contributed the initial project structure, some ideas and the visuals.
 His commit count looks higher because he had lots of Claude usage and told me to use it up, so I worked from his PC.
 
 ## What I built
 
 - Native multi-account support, plus workspaces that group accounts
-- Native build on all platforms, in Rust with a Slint UI
+- Native build on all platforms, in [[Rust]] with a [[Slint]] UI
 - In-chat previews and many quality-of-life features
-- Windows and Linux build scripts and CI builds
+- [[Windows]] and [[Linux]] build scripts and CI builds
 
 ## Technical highlights
 

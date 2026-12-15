@@ -30,7 +30,7 @@ tags:
 
 ## Overview
 
-Hyprland plugins are built against the compositor's headers, so API changes in Hyprland break them. I sent fixes to
+[[Hyprland]] plugins are built against the compositor's headers, so API changes in Hyprland break them. I sent fixes to
 third-party plugin repos so they kept compiling after three changes: the new hash checking (Hyprland PR 12110,
 see [[Hyprland Contributions]]), the API change in commit 40d8fa8, and Window Rules V3.
 
@@ -44,7 +44,7 @@ see [[Hyprland Contributions]]), the API change in commit 40d8fa8, and Window Ru
 - [hyprland-virtual-desktops](https://github.com/levnikmyskin/hyprland-virtual-desktops/pull/100) (+4/−2)
 - [hyprtasking](https://github.com/r00t3g/hyprtasking/pull/1) (+3/−2)
 - [hyprtoplr](https://github.com/SsubezZ/hyprtoplr/pull/1) (+3/−2)
-- imgborders on Codeberg (zacoons/imgborders #8)
+- imgborders on [[Codeberg]] (zacoons/imgborders #8)
 
 ### Fixes for 40d8fa8 (2025-11)
 
@@ -57,7 +57,7 @@ see [[Hyprland Contributions]]), the API change in commit 40d8fa8, and Window Ru
 ### Window Rules V3 (2025-11)
 
 - [hyprland-easymotion](https://github.com/zakk4223/hyprland-easymotion/pull/32)
-- imgborders on Codeberg (zacoons/imgborders #9)
+- imgborders on [[Codeberg]] (zacoons/imgborders #9)
 
 ## Outcome
 

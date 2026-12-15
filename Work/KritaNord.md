@@ -26,12 +26,12 @@ tags:
 
 ## Overview
 
-A Nord-style theme for Krita. It works and is installed following the Zoldyako Krita Themes guide linked in the
+A [[Nord]]-style theme for [[Krita]]. It works and is installed following the Zoldyako Krita Themes guide linked in the
 README.
 
 ## What I built
 
-- A Krita theme in the Nord palette
+- A [[Krita]] theme in the [[Nord]] palette
 
 ## Outcome
 

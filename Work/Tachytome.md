@@ -45,7 +45,7 @@ tags:
 
 ## Overview
 
-An mpv script that turns the video player into a cutting tool. You mark in, mark out and press Enter, and the
+An [[mpv]] script that turns the video player into a cutting tool. You mark in, mark out and press Enter, and the
 clip renders in the background while playback continues. Built to process ~1 TB of personal gameplay clips.
 The name combines Greek *tachos* (τάχος, speed) and *tome* (τομή, cut).
 
@@ -55,22 +55,22 @@ The name combines Greek *tachos* (τάχος, speed) and *tome* (τομή, cut).
 - Encoding to AV1, H.265 or H.264 on the CPU or on Nvidia, AMD and Intel GPUs, plus lossless cuts that take about a second
 - Chained resolution operations: scaling, cropping, automatic black-bar removal (`auto 720p`)
 - Audio track management: keep, drop, mix and rename tracks (e.g. game and mic merged into one)
-- Effects (fades, blurs, any FFmpeg filter) and a render queue that survives crashes
-- Optional deletion of the source after cutting, screenshots straight to the clipboard, URL and YouTube input
+- Effects (fades, blurs, any [[FFmpeg]] filter) and a render queue that survives crashes
+- Optional deletion of the source after cutting, screenshots straight to the clipboard, URL and [[YouTube]] input
 - User-defined menus, presets, packs and translations (English, Serbian and Russian included)
 - Cross-platform installers (`install.sh` for Linux/macOS, `install.ps1` for Windows) that offer to install missing dependencies
 - A documentation wiki (separate repo, tachytome-wiki)
 
 ## Technical highlights
 
-- Pure Lua inside mpv's scripting API; FFmpeg pipelines built and queued from the script
+- Pure [[Lua]] inside [[mpv]]'s scripting API; [[FFmpeg]] pipelines built and queued from the script
 - Hardware encoder selection across three GPU vendors, with a CPU fallback
 - Crash-safe persistent render queue
 
 ## Outcome
 
 Two releases (1.0.0 and 2.0.0, Nov 2026) and listed in the awesome-mpv list (PR pending). It's my daily tool for clip management.
-Replaced my earlier Zig attempt, [[Tomos]].
+Replaced my earlier [[Zig]] attempt, [[Tomos]].
 
 ## AI use
 

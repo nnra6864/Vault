@@ -32,9 +32,9 @@ tags:
 
 ## Overview
 
-My first serious Unity project, made after a small chicken/egg Super Mario-style remake. The idea is the ability to
+My first serious [[Unity]] project, made after a small chicken/egg Super Mario-style remake. The idea is the ability to
 slow down everything around you, which I always liked in games. It is 3D but viewed from the side. The private
-repository (7 commits, 2023-03 to 2025-06) points to a YouTube playlist that follows the development.
+repository (7 commits, 2023-03 to 2025-06) points to a [[YouTube]] playlist that follows the development.
 
 ## What I built
 

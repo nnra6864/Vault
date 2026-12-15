@@ -34,16 +34,16 @@ tags:
 
 ## Overview
 
-Personal Neovim configuration written in Lua (earlier based on `kickstart.nvim`), organized with one file per plugin in `lua/plugins` and centralized keymaps in `lua/config/keymaps.lua`.
+Personal [[Neovim]] configuration written in [[Lua]] (earlier based on `kickstart.nvim`), organized with one file per plugin in `lua/plugins` and centralized keymaps in `lua/config/keymaps.lua`.
 
 ## What I built
 
-- Multi-language LSP, Treesitter, formatting, and debugging for C/C++, C#, Zig, Dart/Flutter, Python, Lua, Bash, fish, Markdown, Typst, and YAML, skipping uninstalled servers
-- Obsidian-compatible vault workflow: links, backlinks, link-updating file renames, timestamped notes, TODO carryover, vault-scoped autosave, last-note session restore, list/checkbox/quote continuation, and pinned heading/task context
+- Multi-language LSP, Treesitter, formatting, and debugging for C/C++, [[C#]], [[Zig]], [[Dart]]/Flutter, [[Python]], Lua, Bash, fish, Markdown, Typst, and YAML, skipping uninstalled servers
+- [[Obsidian]]-compatible vault workflow: links, backlinks, link-updating file renames, timestamped notes, TODO carryover, vault-scoped autosave, last-note session restore, list/checkbox/quote continuation, and pinned heading/task context
 - Orthodox Bible integration across five languages with unified verse numbering, hover translations, parallel splits, and cross-references
 - Theme integration with [[Kosm]] (live-reloaded colors and an oh-my-posh-style statusline)
-- Git tooling (`lazygit`, commit-to-commit diffs, history, blame, gutter hunks), `yazi` file management, context-aware auto-closing pairs, animated scrolling, and per-buffer indent detection
+- [[Git]] tooling (`lazygit`, commit-to-commit diffs, history, blame, gutter hunks), `yazi` file management, context-aware auto-closing pairs, animated scrolling, and per-buffer indent detection
 
 ## Outcome
 
-Actively developed and used daily as both a code editor and Obsidian vault replacement.
+Actively developed and used daily as both a code editor and [[Obsidian]] vault replacement.

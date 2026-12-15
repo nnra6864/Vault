@@ -34,14 +34,14 @@ tags:
 
 ## Overview
 
-A transparent Nord-themed CSS theme for Discord, intended for use with compositors that provide window blur (such as Hyprland).
+A transparent Nord-themed [[CSS]] theme for [[Discord]], intended for use with compositors that provide window blur (such as [[Hyprland]]).
 
 ## What I built
 
-- `TransparentNord.css` stylesheet compatible with Vencord (online themes URL) and BetterDiscord, based on CapnKitten's
+- `TransparentNord.css` stylesheet compatible with [[Vencord]] (online themes URL) and [[BetterDiscord]], based on CapnKitten's
   Translucence BetterDiscord theme
   (`@import url(https://capnkitten.github.io/BetterDiscord/Themes/Translucence/css/source.css)`)
 
 ## Outcome
 
-Published on GitHub. The theme was finished. I do not use it anymore.
+Published on [[GitHub]]. The theme was finished. I do not use it anymore.

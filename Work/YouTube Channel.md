@@ -40,8 +40,8 @@ tags:
 
 ## Overview
 
-My YouTube channel, "Enenra" (@_Enenra). It has 139 public videos uploaded from 2016-12 to 2024-09 and about
-97,800 views in total. The content is mainly Geometry Dash (2016 to 2023) and CS:GO fragmovies and highlights
+My [[YouTube]] channel, "Enenra" (@_Enenra). It has 139 public videos uploaded from 2016-12 to 2024-09 and about
+97,800 views in total. The content is mainly [[Geometry Dash]] (2016 to 2023) and [[CS:GO]] fragmovies and highlights
 (2018 to 2020), plus a few other uploads. Titles in the form "X by: Someone" show other creators' levels, not
 my work.
 
@@ -49,8 +49,8 @@ my work.
 
 | Years | Videos | Views | Content |
 |---|---|---|---|
-| 2016-2017 | 24 | ~2.0k | Geometry Dash level previews and early clips |
-| 2018 | 20 | ~5.2k | Geometry Dash and CS:GO clips, a Geometry Dash part, other misc. uploads |
+| 2016-2017 | 24 | ~2.0k | [[Geometry Dash]] level previews and early clips |
+| 2018 | 20 | ~5.2k | Geometry Dash and [[CS:GO]] clips, a Geometry Dash part, other misc. uploads |
 | 2019 | 31 | ~51.1k | Geometry Dash layouts, showcases and demons, CS:GO clips |
 | 2020 | 49 | ~22.0k | Most active year: CS:GO fragmovies and HvH highlights ([[Still Cold CSGO]] and others) and Geometry Dash layouts |
 | 2021 | 4 | ~14.9k | Geometry Dash showcases and the [[zBot Mega Pack]] download |
@@ -68,7 +68,7 @@ my work.
 
 ## Outcome
 
-2019 produced over half of all views (about 51k), driven by a single Geometry Dash showcase video. The channel has
+2019 produced over half of all views (about 51k), driven by a single [[Geometry Dash]] showcase video. The channel has
 been quiet since 2024-09. It also hosts the development videos for [[Speedster Game]].
 
 The channel is not abandoned: I'm holding it for one large, special project rather than uploading smaller things.
