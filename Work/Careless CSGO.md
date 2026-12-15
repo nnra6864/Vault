@@ -3,8 +3,8 @@ title: Careless CSGO
 summary: Short CS:GO fragmovie made as a 500-subscriber special.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-06-20
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

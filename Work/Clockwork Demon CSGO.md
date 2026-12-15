@@ -3,8 +3,8 @@ title: Clockwork Demon CSGO
 summary: CS:GO edit combining gameplay clips recorded with skeet.cc / gamesense.pub.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-08-23
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

@@ -3,8 +3,8 @@ title: Nordic Tiles
 summary: Loopable Nord-themed 3D background animation created in Blender.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2024-01-26
+date_source: upload
 duration: ~1 day
 team: solo
 tools:

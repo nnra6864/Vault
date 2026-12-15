@@ -3,8 +3,8 @@ title: Potential
 summary: Simple Unity platformer about escaping a challenging maze, the third and final game I made for Metropolitan University.
 status: finished
 started: 2024-02-01
-ended:
-date_source: commits
+ended: 2024-02-01
+date_source: upload
 duration: ~1 week
 team: solo
 languages:

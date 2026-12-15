@@ -60,6 +60,6 @@ Counter-Strike is the game I have played the most. Hours by version:
 - Servers and tooling: [[CS 1.6 Podman]], [[goldsrc-demo-tools]], [[hltv-tools]], [[Zombie Plague]]; the server ports are part of my [[Homelab]]
 - Config and ricing: [[Kosm]]; public notes [[Counter-Strike Config]], [[Counter-Strike Servers]], [[CS2 Movement Config]], [[CS2 Practice Config]]
 - Video edits: [[Still Cold CSGO]], [[Dior CSGO]], [[Flicc CSGO]], [[Crash Dummy CSGO]], [[Careless CSGO]], [[Mary Jane CSGO]],
-  [[Clockwork Demon CSGO]], [[Kill Yourself CSGO]], [[Insomnia CSGO]], [[Invincible CSGO]], [[One Taste CSGO]],
+  [[Clockwork Demon CSGO]], [[Kill Yourself CSGO]], [[Insomnia CSGO]], [[Invincible CSGO]], [[One Taste CSGO]], [[Guardian CSGO]], [[Flawless CSGO]], [[Infected Strike CSGO]], [[Sentiment CSGO]], [[Corona CSGO]],
   [[Control CSGO]] and [[CSGO to Unreal]]
 - An unfinished idea for a CS:GO customization tool that would swap the startup intro and menu background video, change fonts and text colors, and save presets

@@ -3,8 +3,8 @@ title: Crash Dummy CSGO
 summary: Third CS:GO edit made using skeet.cc / gamesense.pub.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-06-13
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

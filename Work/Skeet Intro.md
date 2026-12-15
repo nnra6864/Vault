@@ -3,8 +3,8 @@ title: Skeet Intro
 summary: Intro video made for skeet.cc / gamesense.pub in After Effects.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2024-03-30
+date_source: upload
 duration: 1 day
 team: solo
 tools:

@@ -3,8 +3,8 @@ title: Still Cold ft. Skeet.cc Gamesense.pub CSGO
 summary: CS:GO fragmovie created for the 2020 skeet.cc / gamesense.pub Spotlight Contest.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-12-15
+date_source: upload
 duration: ~1 week
 team: solo
 stack:

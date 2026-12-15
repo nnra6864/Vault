@@ -3,8 +3,8 @@ title: Invincible CSGO
 summary: CS:GO HvH fragmovie edited from clips recorded with skeet.cc/gamesense.pub.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-11-01
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

@@ -3,8 +3,8 @@ title: Nordic CSGO Intro
 summary: A Nord-themed 3D recreation of the CS:GO intro made in Blender.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2024-01-26
+date_source: upload
 duration: ~1 day
 team: solo
 tools:

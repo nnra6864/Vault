@@ -4,7 +4,7 @@ aliases:
   - Enenra
   - _Enenra
 summary: Personal YouTube channel "Enenra" (@_Enenra) with 139 public videos from 2016 to 2024, mostly Geometry Dash and CS:GO content, totaling about 98k views.
-status: archived
+status: active
 started: 2016-12
 ended: 2024-09
 date_source: upload
@@ -16,6 +16,7 @@ tools:
 links:
   site: https://www.youtube.com/@_Enenra
 metrics:
+  subscribers: 525
   videos: 139
   views: 97823
 related:
@@ -25,6 +26,9 @@ related:
   - "[[Skeet Intro]]"
   - "[[Video Editing]]"
   - "[[Speedster Game]]"
+  - "[[nnra YouTube Channel]]"
+  - "[[Other YouTube Channels]]"
+  - "[[zBot Mega Pack]]"
 tags:
   - work/experience
   - media/video
@@ -49,7 +53,7 @@ my work.
 | 2018 | 20 | ~5.2k | Geometry Dash and CS:GO clips, a Geometry Dash part, other misc. uploads |
 | 2019 | 31 | ~51.1k | Geometry Dash layouts, showcases and demons, CS:GO clips |
 | 2020 | 49 | ~22.0k | Most active year: CS:GO fragmovies and HvH highlights ([[Still Cold CSGO]] and others) and Geometry Dash layouts |
-| 2021 | 4 | ~14.9k | Geometry Dash showcases and the zBot Mega Pack download |
+| 2021 | 4 | ~14.9k | Geometry Dash showcases and the [[zBot Mega Pack]] download |
 | 2022-2024 | 11 | ~2.6k | Geometry Dash 2.2 runs and showcases, [[Skeet Intro]], two "Deadlock" videos |
 
 ## Top videos by views
@@ -66,4 +70,7 @@ my work.
 
 2019 produced over half of all views (about 51k), driven by a single Geometry Dash showcase video. The channel has
 been quiet since 2024-09. It also hosts the development videos for [[Speedster Game]].
-<!-- TODO: subscriber count, and whether you plan to upload again -->
+
+The channel is not abandoned: I'm holding it for one large, special project rather than uploading smaller things.
+Day-to-day project videos go to [[nnra YouTube Channel]] instead. Other channels I've run are in
+[[Other YouTube Channels]].

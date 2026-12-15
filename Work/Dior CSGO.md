@@ -3,8 +3,8 @@ title: Dior CSGO
 summary: First CS:GO edit with clips recorded using skeet.cc / gamesense.pub.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-06-07
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

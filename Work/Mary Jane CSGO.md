@@ -3,8 +3,8 @@ title: Mary Jane CSGO
 summary: Short CS:GO fragmovie with clips recorded using skeet.cc / gamesense.pub.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-07-07
+date_source: upload
 duration: < 1 week
 team: solo
 stack:

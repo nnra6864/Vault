@@ -1,7 +1,7 @@
 ---
 title: PortalShift
 summary: Unity portal puzzle game made under the NnStdios organization with three other contributors.
-status: finished
+status: abandoned
 started: 2024-03-26
 ended: 2024-07-13
 date_source: commits

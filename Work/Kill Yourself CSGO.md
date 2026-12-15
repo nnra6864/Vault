@@ -3,8 +3,8 @@ title: Kill Yourself CSGO
 summary: CS:GO fragmovie edited in Premiere Pro using clips recorded with Skeet.
 status: finished
 started:
-ended:
-date_source: unknown
+ended: 2020-09-06
+date_source: upload
 duration: ~1 week
 team: solo
 stack:
