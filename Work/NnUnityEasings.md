@@ -29,8 +29,11 @@ tags:
 Easing functions for Unity, forked from the public [EasingFunctions](https://gist.github.com/cjddmut/d789b9eb78216998e95c) gist.
 I use it actively in my Unity work.
 
+## What I built
+
+- Adapted the gist to my workflow
+- Likely added an enum and options to ease via that enum (I am not sure)
+
 ## Outcome
 
 21 commits between May 2025 and Dec 2026.
-
-<!-- TODO: what you changed or added compared to the original gist -->

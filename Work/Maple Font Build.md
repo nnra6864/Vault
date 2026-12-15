@@ -8,8 +8,14 @@ date_source: unknown
 team: solo
 stack:
   - Maple Mono
+ai_assisted: true
 links:
   repo: https://github.com/nnra6864/maple-font
+related:
+  - "[[Katana]]"
+  - "[[zeux]]"
+  - "[[agon]]"
+  - "[[Ousia]]"
 tags:
   - work/project
   - media/design
@@ -20,6 +26,11 @@ tags:
 ## Overview
 
 A fork of [Maple Mono](https://font.subf.dev), an open-source monospace font with round corners, ligatures and
-Nerd Font icons. I use the fork to build the font with my own settings. The fork was created in Aug 2026.
+Nerd Font icons. I use the fork to build the font with my own settings, toggling a few font features. The fork was created in Aug 2026.
 
-<!-- TODO: which settings you customize and where the built font is used -->
+Maple Mono is my font everywhere: on my system and in every project I ship, including [[Katana]], [[zeux]], [[agon]]
+and [[Ousia]].
+
+## AI use
+
+An agent wrote the build and update scripts for me. My part was choosing the settings and using the result.

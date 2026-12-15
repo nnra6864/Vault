@@ -14,6 +14,7 @@ stack:
   - Skeet
 tools:
   - Premiere Pro
+  - After Effects
   - Photoshop
 links:
   video: https://www.youtube.com/watch?v=jLlnyzSwSQI

@@ -19,7 +19,8 @@ links:
 metrics:
   commits: 21
   code_kb: 35
-related: []
+related:
+  - "[[Nisualizer]]"
 tags:
   - work/project
   - dev/lang/csharp
@@ -45,5 +46,4 @@ A C# project that captures the loudness of whatever the system is playing. It wo
 
 ## Outcome
 
-Not actively maintained, but it should still work. Last commit 2026-03.
-<!-- TODO: which of my projects use it -->
+Not actively maintained, but it should still work. Last commit 2026-03. It is used by [[Nisualizer]].

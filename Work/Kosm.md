@@ -11,6 +11,7 @@ ended:
 date_source: commits
 duration: ~1 month
 team: solo
+ai_assisted: true
 languages:
   - Zig
   - Lua
@@ -72,3 +73,8 @@ The Zig successor to [[Ricer]] and [[Ricer CS]], hosted under the `ktisigonos` (
 ## Outcome
 
 Active ecosystem with 425 commits in the core repository and 43 companion plugin and adapter repositories under `ktisigonos`.
+
+## AI use
+
+Kosm and the other `ktisigonos` projects are fully agentically engineered: AI wrote the code under my direction. My
+work is the design, direction and review of the result, as with [[agon]] and [[Ousia]].

@@ -23,6 +23,7 @@ stack:
   - Steam Audio
 tools:
   - Neovim
+ai_assisted: true
 links:
   repo: https://github.com/NnStdios/agon
 metrics:
@@ -59,4 +60,10 @@ The name is Greek *agon* (Ἀγών), fierce combat and struggle.
 ## Outcome
 
 In active development.
+
+## AI use
+
+agon is fully agentically engineered: AI wrote the code under my direction. My work is the design, direction and
+review of the result, as with [[Ousia]] and [[Kosm]].
+
 <!-- TODO: current features (rendering, netcode, movement), screenshots or videos -->

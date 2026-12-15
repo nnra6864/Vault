@@ -2,9 +2,9 @@
 title: Hyprland Support
 summary: Over 3000 messages helping others in the Hyprland community, which earned the "Active AF" role in the Hyprland Discord.
 status: active
-started:
+started: 2023-08
 ended:
-date_source: unknown
+date_source: memory
 team: community
 role: community helper
 stack:
@@ -35,5 +35,5 @@ Helping other users in the Hyprland community (Discord). I have sent more than 3
 
 ## Notes
 
-I have helped countless people and received help myself.
-<!-- TODO: since when you have been active there -->
+I have helped countless people and received help myself. I have been active there since the Tumbleweed days
+(2023-08) until now, a bit less lately since moving away from Discord.

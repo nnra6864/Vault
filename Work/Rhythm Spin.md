@@ -1,21 +1,21 @@
 ---
 title: Rhythm Spin
-summary: Rhythm game idea with a spinning object; a prototype exists, but I consider it horrible.
+summary: Unity rhythm game idea with a spinning object, scrapped quickly after a concept around August 2023.
 status: idea
-started:
+started: 2023-08
 ended:
-date_source: unknown
+date_source: memory
 team: solo
+stack:
+  - Unity
 tags:
   - work/idea
-  - gamedev
+  - gamedev/unity
 ---
 # Rhythm Spin
 
 ## Overview
 
-A rhythm game idea built around a spinner. A prototype exists, but I am not happy with it and it went no further.
-My only note on it is a list of settings to add as triggers: spinner size, spinner sphere size, background color
-and spinner spin speed.
-
-<!-- TODO: engine, dates and what the game was supposed to be -->
+A Unity rhythm game idea built around a spinner. The concept screenshot is from around 2023-08-02 (approximate). I
+scrapped it fast and am not happy with the prototype. My only note on it is a list of settings to add as triggers:
+spinner size, spinner sphere size, background color and spinner spin speed.

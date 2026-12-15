@@ -21,6 +21,7 @@ metrics:
   my_commits: 29
 related:
   - "[[PortalShift]]"
+  - "[[BeatRunner]]"
   - "[[NnStdios]]"
   - "[[Open Source Tool Contributions]]"
 tags:
@@ -37,8 +38,12 @@ BiggyStudios is the organization of my friend Kubanana. I am a member and contri
 
 ## What I built
 
-- **Vector-Zero** (private, "a movement shooter"): 26 of 318 commits, 2024-05 to 2026-03, plus the Kill Feed PR
-- **Roughball** and the Ball prototypes (private): 3 commits of mine
+- **Vector-Zero** (private, "a movement shooter"): the organization's main project, 26 of 318 commits, 2024-05 to
+  2026-03, plus the Kill Feed PR
+- **[[BeatRunner]]** is also Kubanana's game
+- Heavy playtesting on all his projects and build scripts, over time
+- Small repos with my commits (3 each): Ball, Flyball, Moveball, Roughball, Smoothball and Vzme. All commits in them
+  are mine
 - Pull requests to Kubanana's own repositories, listed below
 
 ## Pull requests
@@ -67,4 +72,3 @@ BiggyStudios is the organization of my friend Kubanana. I am a member and contri
 ## Outcome
 
 Nine merged PRs and ongoing work in the organization's Unity projects. I also made [[PortalShift]] with Kubanana.
-<!-- TODO: which other BiggyStudios projects you worked on and in what capacity -->

@@ -18,7 +18,6 @@ tags:
 
 ## Overview
 
-An organization and planning tool. Only a private repository with two commits exists (2022-12-21, about 1.5 KB of C#),
-so it never got started in earnest.
-
-<!-- TODO: why it was dropped -->
+I wanted a better Milanote: an infinite canvas for planning, in C# WinForms. I started it but gave up quickly with
+nothing to show. Only a private repository with two commits exists (2022-12-21, about 1.5 KB of C#), so it is mostly
+an idea.

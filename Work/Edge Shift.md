@@ -2,9 +2,9 @@
 title: Edge Shift
 summary: Mobile game with a level editor, started as a money-making project and abandoned after about a month because the gameplay was not fun.
 status: abandoned
-started:
+started: 2022-09
 ended:
-date_source: unknown
+date_source: memory
 duration: ~1 month
 team: solo
 stack:
@@ -18,8 +18,6 @@ tools:
 links:
   video: https://youtu.be/7jL1fXMPpZg
   soundcloud: https://soundcloud.com/nnra-820924319/save-the-nord-zigzag
-related:
-  - "[[Save The Nord]]"
 tags:
   - work/project
   - gamedev/unity
@@ -29,7 +27,8 @@ tags:
 
 ## Overview
 
-A mobile game that started as an attempt to make money. Along the way the level editor became the part I enjoyed
+A mobile game from around 2022-09 (the earliest screenshot is dated 2022-09-18; I developed it a bit before that too).
+It started as an attempt to make money. Along the way the level editor became the part I enjoyed
 most, and the project turned into a passion project. It was abandoned after about a month.
 
 ## What I built
@@ -41,7 +40,8 @@ most, and the project turned into a passion project. It was abandoned after abou
 
 Abandoned. The game concept had a major flaw: not enough gameplay, and it was not very fun.
 
-<!-- TODO: add start year and confirm the link to Save The Nord (the SoundCloud track is titled "save-the-nord-zigzag") -->
+The SoundCloud track linked above is the "STN - ZigZag" track from Save The Nord. The two games are otherwise
+unrelated.
 
 ## Notes
 

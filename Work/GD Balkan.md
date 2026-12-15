@@ -26,9 +26,14 @@ A YouTube channel a friend and I made for Geometry Dash content aimed at the Bal
 
 ## What I built
 
-Several videos for the channel. I put a lot of work into them.
+Educational videos for the channel, made with my friend Plumman. It was meant to be like "CS Balkan" by Ljuba, but for
+Geometry Dash. I put a lot of work into them.
 
-<!-- TODO: what the videos were, roughly when, and how many -->
+- I clearly remember making a polished tutorial on the "dominator effect" (the rainbow line that changes colour), with
+  a timelapse and a showcase
+- Possibly also another tutorial, maybe on installing texture packs (not sure)
+
+<!-- TODO: how many videos and when -->
 
 ## Outcome
 

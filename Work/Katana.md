@@ -1,7 +1,7 @@
 ---
 title: Katana
-summary: Active Unity game project under NnStdios, started for the Pirate Software Game Jam and continued by a three-person team.
-status: active
+summary: Unity game project under NnStdios, started for the Pirate Software Game Jam, which I led and mostly built before dropping it.
+status: abandoned
 started: 2025-01-16
 ended:
 date_source: commits
@@ -60,8 +60,13 @@ A Unity game project developed under [[NnStdios]] with `Apo-lab` and `Trowee`. I
 
 ## Outcome
 
-In active development on GitHub, Forgejo and GitLab.
+Abandoned by me. The repository is on GitHub, Forgejo and GitLab. I have reopened it a few times since to update Unity
+and contribute to the packages we used. eldrejko has since taken it over and is vibe coding it with an AI model.
 
 ## Notes
 
 Regardless of whether this project is ever finished, it's been the single greatest learning experience for me—from learning just about every aspect of Unity, to truly understanding Git (LFS, submodules, relative paths), to being the project lead and figuring out the entire asset pipeline.
+
+I carried it for over a year, building nearly all of it with little help, and kept being told "tomorrow" and then
+waiting a month. After eldrejko called me lazy for refusing to adjust a model he asked me to adjust, I dropped it. I am
+not sure how I feel about him vibe coding it now, since I let it die.

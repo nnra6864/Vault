@@ -32,15 +32,23 @@ tags:
 
 ## Overview
 
-My first game ever. The idea is the ability to slow down everything around you, which I always liked in games.
-The private repository (7 commits, 2023-03 to 2025-06) points to a YouTube playlist that follows the development.
+My first serious Unity project, made after a small chicken/egg Super Mario-style remake. The idea is the ability to
+slow down everything around you, which I always liked in games. It is 3D but viewed from the side. The private
+repository (7 commits, 2023-03 to 2025-06) points to a YouTube playlist that follows the development.
 
 ## What I built
 
-- A Unity game around slowing down time for everything but the player
+- Movement and interactions with chests
+- A working time-slowing mechanic
+- Ideas for different kinds of speedsters
+- A sword model and some particles
 
 ## Outcome
 
-The repository is private and has seen few commits; the last is from 2025-06.
-<!-- TODO: confirm status (finished, abandoned or still in progress), what the game looks like, and whether it is playable anywhere -->
+Abandoned. The repository is private and has seen few commits; the last is from 2025-06.
+
+## Notes
+
+Nothing insane, it was my first project.
+
 <!-- The 13.9 MB code figure likely includes bundled third-party Unity code; check before quoting it. -->

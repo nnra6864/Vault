@@ -20,6 +20,7 @@ metrics:
 related:
   - "[[Metropolitan University]]"
   - "[[MET Unity Tutorials]]"
+  - "[[Unity Game Jam Mentoring]]"
   - "[[Unity Support]]"
 tags:
   - work/teaching

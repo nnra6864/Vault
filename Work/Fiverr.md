@@ -2,13 +2,13 @@
 title: Fiverr
 summary: About four years of selling Geometry Dash services on Fiverr, mainly 4K 60FPS level showcases and level beating and verifying, ending when the account was banned.
 status: finished
-started:
-ended:
-date_source: unknown
+started: 2019-11-17
+ended: 2023-11-30
+date_source: memory
 duration: ~4 years
 team: solo
 metrics:
-  income_eur: 600
+  income_eur: 650
 related:
   - "[[Geometry Dash]]"
 tags:
@@ -20,17 +20,21 @@ tags:
 
 ## Overview
 
-Freelance work on Fiverr selling [[Geometry Dash]] services. It lasted about 4 years and earned roughly 600 EUR.
+Freelance work on Fiverr selling [[Geometry Dash]] services. It lasted about 4 years (2019-11-17 to 2023-11-30) and earned roughly 600-700 EUR.
 
 ## What I built
 
-- Many Geometry Dash showcases in 4K 60FPS
-- Beat countless levels for clients
+- Many Geometry Dash showcases in 4K 60FPS, plus edits
+- Beat countless levels for clients (completions)
 - Verified many levels
+- Some of the work is on my own channel as streams or uploads, some on clients' channels, most notably
+  [kamely](https://www.youtube.com/@1kamely) and [jay](https://www.youtube.com/@jay1724)
 
 ## Outcome
 
-Roughly 600 EUR in total. The account was banned without explanation, and no appeal or request for an explanation
-helped.
+Roughly 600-700 EUR in total. The account was banned on 2023-11-30 with no reason given, despite excellent standing.
+Several appeals were refused without explanation.
 
-<!-- TODO: start and end years -->
+## Notes
+
+It was disgusting that the team refused to elaborate.

@@ -43,9 +43,16 @@ A portal puzzle game ("Portal puzzle" in the repo description) developed in the 
 
 ## What I built
 
-- 33 of the 58 commits; the other commits are by EvilGen3301 (14), Kubanana (8) and Trowee (3)
+- Main coder: 33 of the 58 commits, and I also made some of the art
+- The other commits are by EvilGen3301 (14), Kubanana (8) and Trowee (3). Kubanana was meant to help but mostly did not
 
 ## Outcome
 
-One release was published. The last commit is from 2024-07.
-<!-- TODO: what you personally worked on, what each teammate did, and whether the game has a public page (itch.io) -->
+One release was published. The last commit is from 2024-07. We dropped it soon after trying to onboard a new person
+who was lazy. There is no itch.io page.
+
+## Notes
+
+I was basically hard carrying.
+
+<!-- TODO: what EvilGen3301 and Trowee worked on -->

@@ -2,9 +2,9 @@
 title: Homelab
 summary: Self-hosted infrastructure on a home server named Ergasterion, running its services in rootless Podman on ZFS, with VPN, monitoring and a firewall.
 status: active
-started:
+started: 2025-04
 ended:
-date_source: unknown
+date_source: memory
 team: solo
 stack:
   - Podman
@@ -55,8 +55,21 @@ tags:
 
 ## Overview
 
-My self-hosted infrastructure. The server is called Ergasterion and runs everything in rootless Podman. My
-devices are named in Greek: Nous (PC), Ergasterion (server), Synekdemos and Egregoros (laptops), Polytropos (phone), Theoros (tablet).
+My self-hosted infrastructure. The server is called Ergasterion (hostname `ergasterion`) and runs everything in
+rootless Podman. My devices are named in Greek: Nous (PC), Ergasterion (server), Synekdemos and Egregoros (laptops),
+Polytropos (phone), Theoros (tablet).
+
+The current install dates from about a year and a half ago (the machine-id is dated 2025-04-23), but I am not sure
+exactly.
+
+## Hardware and system
+
+Read on 2026-12-15:
+
+- Gigabyte H81M-D2V, Intel Core i7-4770 (4c/8t, 3.4 GHz), 16 GB RAM, Radeon HD 6770 plus the Intel iGPU
+- Kingston A400 240 GB SSD (ZFS pool `zroot`, 220 GB)
+- WD Red Plus 10 TB (ZFS pool `tank`, 9.09 TB, 1.56 TB used)
+- Arch Linux with the `linux-cachyos-server` kernel 7.3.8
 
 ## What I run
 
@@ -64,6 +77,22 @@ devices are named in Greek: Nous (PC), Ergasterion (server), Synekdemos and Egre
   [[Tuwunel]], [[SearXNG]], [[omnisearch]], [[Open WebUI]], [[n8n]], [[File Browser]], [[CS 1.6 Podman]], [[NnSurvival]]
 - Access and monitoring: [[NetBird]] VPN, [[Monitoring Stack]] (Prometheus and Grafana, see [[Prometheus and Grafana setup]])
 - My own server tools: [[sema]] (alerts to Matrix), [[phylax]], [[kivotos]], [[declarative-ddns]], [[declarative-forgejo-mirrors]]
+
+## Containers
+
+40 Podman containers, grouped:
+
+- [[Forgejo]] (+ Anubis, DinD, runner)
+- Matrix: [[Tuwunel]] plus Discord, Telegram and WhatsApp bridges and a receiver
+- [[Mumble]]
+- [[NetBird]] (server + dashboard)
+- OpenCloud (+ Collabora, imagor)
+- Monitoring ([[Monitoring Stack]]): Prometheus, Grafana, Loki, Alloy, Alertmanager, node_exporter, podman_exporter
+- [[Postgres]] + pgAdmin
+- [[SearXNG]] (+ Valkey), [[omnisearch]], Miniflux
+- [[declarative-ddns]]
+- Game servers: counter-strike-NnCompetitive ([[Counter-Strike Servers]]), nn-survival, the Minecraft server ([[NnSurvival]])
+- Sites and apps: nnstdios, 3dprintsrbija, zakazivanje, cenoskop, eds
 
 ## Technical highlights
 
@@ -76,5 +105,3 @@ devices are named in Greek: Nous (PC), Ergasterion (server), Synekdemos and Egre
 ## Outcome
 
 Running and in daily use. It is the self-hosted base for my chat, files, git mirrors, search, monitoring and game servers.
-
-<!-- TODO: when the homelab was started and the server hardware specs -->

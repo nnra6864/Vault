@@ -74,4 +74,24 @@ copies. Related: [[Counter-Strike]], [[Geometry Dash]], [[Fiverr]] (paid Geometr
 | Deadlock | 50+ | Early beta, found and reported several out-of-bounds exploits |
 | Spooky's Jump Scare Mansion | 50+ | Reached the last boss twice |
 
-<!-- TODO: add years of play per game if wanted -->
+## Years and accounts
+
+I have played for lots of years, exact count unknown. [[Geometry Dash]] (since around its release) and Counter-Strike
+1.6 (from a similar age, on the original zombie servers) are by far the longest. I moved to CS:GO in early 2017, later
+CS2.
+
+Steam profiles:
+
+- Current main: [nnra6864](https://steamcommunity.com/id/nnra6864/)
+- Previous main: [Enenra6864](https://steamcommunity.com/id/Enenra6864), CS banned for raging with skeet, and I lost
+  quite a bit of money
+- Second: [MizarYT](https://steamcommunity.com/id/MizarYT), banned (aimware, if I remember right)
+- First: [Enenra2210](https://steamcommunity.com/id/Enenra2210), banned for a rage cheat on an alt linked by Steam
+  Guard to the main, or for an external in a co-op map (I am unsure which)
+
+## Notes
+
+CS 1.6 on the original zombie servers was legit the best shit ever.
+
+After the second ban I was preparing for a tournament on a fresh account with a team (vladatopke, if I remember right,
+and Trowe). On Cache I had 50+ kills in the first half and got banned mid-game, with no cheats.

@@ -9,6 +9,8 @@ duration: < 1 week
 team: solo
 stack:
   - CS:GO
+tools:
+  - Sony Vegas Pro
 links:
   video: https://www.youtube.com/watch?v=ENGa9S-a6EM
 metrics:

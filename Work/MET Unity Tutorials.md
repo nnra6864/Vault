@@ -41,6 +41,5 @@ Video tutorial scripts in Serbian, made for [[Metropolitan University]]. A priva
 
 ## Outcome
 
-Two tutorial scripts written.
-
-<!-- TODO: were the videos recorded and did the university publish them? (I don't remember) -->
+Two tutorial scripts written. The videos were recorded but never published, because I left the university before they
+were.

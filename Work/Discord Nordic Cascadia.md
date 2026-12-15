@@ -38,5 +38,4 @@ and the main difference from upstream is a different font (Cascadia).
 
 ## Outcome
 
-Repository created 2023-06 and last pushed 2024-09.
-<!-- TODO: confirm whether the theme is still in use and whether it is finished or just idle -->
+Finished (the change was just a font). Repository created 2023-06 and last pushed 2024-09. I do not use it anymore.

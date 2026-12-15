@@ -1,7 +1,7 @@
 ---
 title: TransparentNord
 summary: Transparent Nord-themed CSS theme for Discord (Vencord and BetterDiscord), designed for compositors with blur such as Hyprland.
-status: archived
+status: finished
 started: 2024-07-04
 ended: 2024-07-04
 date_source: commits
@@ -38,8 +38,10 @@ A transparent Nord-themed CSS theme for Discord, intended for use with composito
 
 ## What I built
 
-- `TransparentNord.css` stylesheet compatible with Vencord (online themes URL) and BetterDiscord
+- `TransparentNord.css` stylesheet compatible with Vencord (online themes URL) and BetterDiscord, based on CapnKitten's
+  Translucence BetterDiscord theme
+  (`@import url(https://capnkitten.github.io/BetterDiscord/Themes/Translucence/css/source.css)`)
 
 ## Outcome
 
-Published on GitHub. <!-- TODO: confirm whether this theme was finished or left unfinished -->
+Published on GitHub. The theme was finished. I do not use it anymore.

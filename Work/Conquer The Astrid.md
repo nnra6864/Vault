@@ -20,6 +20,7 @@ metrics:
   code_kb: 236
 related:
   - "[[NnStdios]]"
+  - "[[Save The Nord]]"
 tags:
   - work/project
   - dev/lang/csharp
@@ -29,11 +30,16 @@ tags:
 
 ## Overview
 
-A game made together with my friend Kubanana. It was abandoned.
+A continuation of [[Save The Nord]], made in collaboration with my friend Kubanana. It was dropped quickly.
+
+## What I built
+
+- Planets and spinning them
+- Tile selection
+- Smooth zoom
+- All 15 commits in the main repo (2024-05-06 to 2024-05-10)
 
 ## Outcome
 
 A private repo was started on 2023-09-02 (one commit each), and the main repo under NnStdios has 15 commits from
 2024-05-06 to 2024-05-10, after which work stopped.
-
-<!-- TODO: what the game was about and who did what -->

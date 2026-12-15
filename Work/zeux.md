@@ -43,6 +43,10 @@ A chat client for Matrix, Discord and Mumble, and possibly more later. The name 
 meaning "joining". It is an early work in progress and the repository is private until it is ready. It already
 works and is my daily driver; the Discord part is not ready.
 
+Trowee and I work on it equally. I came up with the idea and he wanted the same thing. Whoever wants a feature
+implements it. I did most of the design work; he contributed the initial project structure, some ideas and the visuals.
+His commit count looks higher because he had lots of Claude usage and told me to use it up, so I worked from his PC.
+
 ## What I built
 
 - Native multi-account support, plus workspaces that group accounts
@@ -58,5 +62,3 @@ works and is my daily driver; the Discord part is not ready.
 ## AI use
 
 The project is agentically engineered: AI wrote most of the code under my direction.
-
-<!-- TODO: how work is split between you and Trowee -->

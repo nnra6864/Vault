@@ -24,6 +24,7 @@ stack:
   - Steam Audio
 tools:
   - Neovim
+ai_assisted: true
 links:
   repo: https://github.com/NnStdios/ousia
   mirror: https://git.nnstdios.com/nnra6864/ousia
@@ -58,3 +59,8 @@ Ousia (Οὐσία, essence) is a modular game engine and framework written in Z
 ## Outcome
 
 Actively developed alongside [[agon]].
+
+## AI use
+
+Ousia is fully agentically engineered: AI wrote the code under my direction. My work is the design, direction and
+review of the result, as with [[agon]] and [[Kosm]].

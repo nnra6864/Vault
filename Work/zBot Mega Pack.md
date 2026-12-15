@@ -33,8 +33,7 @@ with a 2-minute showcase video that linked to the download (Google Drive and oth
 
 - Made the pack for every official level, map pack and gauntlet
 - Made the release video and hosted the download on several mirrors
-
-<!-- TODO: what the pack files are (zBot replays/macros?) and how long it took to make -->
+- The pack is zBot replays (macros) for those levels, as far as I remember
 
 ## Outcome
 

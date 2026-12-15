@@ -45,5 +45,5 @@ Timeline using objects from the hierarchy and scene, along with their position, 
 
 ## Outcome
 
-The repository is private and I do not have permission to share the code. Only the description is public.
-<!-- TODO: whether it was adopted by the team and how it was used in production -->
+The repository is private and I do not have permission to share the code. Only the description is public. I believe the
+team used it in production, but I am not 100% sure.

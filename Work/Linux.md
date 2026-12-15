@@ -2,10 +2,9 @@
 title: Linux
 summary: Daily-driving Linux for years across Fedora, openSUSE Tumbleweed, Gentoo, NixOS and Arch (now with CachyOS kernel and repos), with a fully customized Hyprland desktop.
 status: active
-started:
+started: 2022
 ended:
-date_source: unknown
-duration: ~? years
+date_source: memory
 team: solo
 stack:
   - Arch Linux
@@ -39,15 +38,18 @@ tags:
 
 ## Overview
 
-Linux has been my only OS since <!-- TODO: year you left Windows -->. Distro history, in order:
+I left Windows gradually, starting in 2022. Distro history, in order:
 
-| Distro | How long | Why I moved on |
-|---|---|---|
-| Fedora | ~1 month | <!-- TODO --> |
-| openSUSE Tumbleweed | a few months | <!-- TODO --> |
-| Gentoo | a few months | <!-- TODO --> |
-| NixOS | ~1 week | <!-- TODO --> |
-| Arch Linux | a few years, ongoing | Still here, now with the CachyOS kernel and repos on top ([[Cachy on Arch]]) |
+| Distro | When | How long | Notes |
+|---|---|---|---|
+| Fedora | earliest screenshot 2022-05-29 | about a month | Dual-booted with Windows, not daily-driven. Set up GNOME, fully themed |
+| openSUSE Tumbleweed | from ~2023-08-27 | until 2023-10 | Used with Hyprland, set up with help from my friend b1tt. Went back to Windows in 2023-10 because I started the game dev program at uni ([[Metropolitan University]]) and needed Unity |
+| Gentoo | from 2024-01 | a good while | I accidentally wiped my 500 GB HDD during the install and had to recover it |
+| NixOS | VM ~2024-03-24, real PC 2024-04-25 | a few days | Tried in a VM first, then on my real PC |
+| Arch Linux | from 2024-04-28 | ongoing | Still here. Added the CachyOS kernel and repos around 2026-02-20, give or take a few days ([[Cachy on Arch]]) |
+
+All of it on Hyprland (since the Tumbleweed days) with my own config written from scratch, no AI. There was AI back
+then, but it was bad.
 
 ## What I do with it
 
