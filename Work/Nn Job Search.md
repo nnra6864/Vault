@@ -2,9 +2,10 @@
 title: Nn Job Search
 summary: n8n workflow that scrapes 4 game-dev job boards, has a local LLM score each new offer against my CV, writes tailored cover letters for good matches and posts them to Matrix.
 status: active
-started:
+started: 2026-04
 ended:
-date_source: unknown
+date_source: memory
+duration: ~1-2 months of work
 team: solo
 stack:
   - n8n
@@ -57,5 +58,3 @@ A single [[n8n]] workflow, run manually:
 - Runs entirely on my [[Homelab]] with a local LLM; no paid API
 - Config-driven sources, so adding a platform needs no new logic
 - Structured outputs with JSON schemas and retry-on-fail for the LLM steps
-
-<!-- TODO: start date -->
