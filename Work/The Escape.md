@@ -17,7 +17,7 @@ related:
   - "[[Blender]]"
 tags:
   - work/idea
-  - gamedev/unity
+  - dev/gamedev/unity
 ---
 # The Escape
 

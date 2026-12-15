@@ -26,7 +26,7 @@ related:
 tags:
   - work/project
   - linux/hyprland
-  - gamedev/shader
+  - dev/gamedev/shader
   - linux/ricing
 ---
 # Hyprstorm

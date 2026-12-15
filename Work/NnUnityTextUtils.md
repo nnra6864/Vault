@@ -27,8 +27,8 @@ tags:
   - work/project
   - dev/lang/csharp
   - dev/lib
-  - gamedev/unity
-  - gamedev/tool
+  - dev/gamedev/unity
+  - dev/gamedev/tool
   - open-source
 ---
 # NnUnityTextUtils

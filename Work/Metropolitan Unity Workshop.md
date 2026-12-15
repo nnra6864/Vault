@@ -25,7 +25,7 @@ related:
 tags:
   - work/teaching
   - university/metropolitan
-  - gamedev/unity
+  - dev/gamedev/unity
   - dev/lang/csharp
   - teaching
 ---

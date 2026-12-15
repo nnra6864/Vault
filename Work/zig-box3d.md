@@ -29,7 +29,7 @@ tags:
   - dev/lang/zig
   - dev/lang/python
   - dev/lib
-  - gamedev/physics
+  - dev/gamedev/physics
   - open-source
 ---
 # zig-box3d

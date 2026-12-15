@@ -29,8 +29,8 @@ metrics:
 tags:
   - work/project
   - dev/lang/csharp
-  - gamedev/unity
-  - gamedev/tool
+  - dev/gamedev/unity
+  - dev/gamedev/tool
   - open-source
 ---
 # Smooth Scene Camera

@@ -10,7 +10,7 @@ stack:
   - Unity
 tags:
   - work/idea
-  - gamedev/unity
+  - dev/gamedev/unity
 ---
 # Rhythm Spin
 

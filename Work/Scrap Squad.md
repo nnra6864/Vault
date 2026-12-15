@@ -22,7 +22,7 @@ related:
   - "[[NnStdios]]"
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
 ---
 # Scrap Squad
 

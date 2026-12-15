@@ -15,7 +15,7 @@ metrics:
   commits: 5
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - docs
 ---
 # Unity Project Rules

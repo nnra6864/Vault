@@ -38,8 +38,8 @@ related:
 tags:
   - work/project
   - dev/lang/zig
-  - gamedev
-  - gamedev/engine
+  - dev/gamedev
+  - dev/gamedev/engine
   - game/cs
 ---
 # agon

@@ -38,8 +38,8 @@ tags:
   - work/project
   - dev/lang/csharp
   - dev/lang/hlsl
-  - gamedev/unity
-  - gamedev/shader
+  - dev/gamedev/unity
+  - dev/gamedev/shader
   - university/metropolitan
 ---
 # Hopeless

@@ -10,7 +10,7 @@ metrics:
   commits: 1
 tags:
   - work/idea
-  - gamedev/engine
+  - dev/gamedev/engine
 ---
 # Voxel Terrain
 

@@ -37,7 +37,7 @@ tags:
   - work/project
   - linux/hyprland
   - linux/wayland
-  - gamedev/unity
+  - dev/gamedev/unity
   - dev/lang/lua
   - dev/lang/shell
   - open-source

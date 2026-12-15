@@ -42,7 +42,7 @@ tags:
   - dev/lang/zig
   - dev/lang/cpp
   - dev/lang/python
-  - gamedev/engine
+  - dev/gamedev/engine
   - open-source
 ---
 # Ousia

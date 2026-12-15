@@ -16,7 +16,7 @@ metrics:
   code_kb: 4920
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - dev/lang/csharp
 ---
 # Escapeon

@@ -18,7 +18,7 @@ metrics:
   code_kb: 235
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - dev/lang/csharp
   - dev/lang/hlsl
 ---

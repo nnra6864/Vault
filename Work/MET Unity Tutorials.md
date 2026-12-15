@@ -22,7 +22,7 @@ related:
   - "[[Metropolitan Unity Workshop]]"
 tags:
   - work/teaching
-  - gamedev/unity
+  - dev/gamedev/unity
   - university/metropolitan
   - teaching
 ---

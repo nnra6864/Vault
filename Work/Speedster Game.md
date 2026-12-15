@@ -25,7 +25,7 @@ related:
   - "[[TeleShooter]]"
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - dev/lang/csharp
 ---
 # Speedster Game

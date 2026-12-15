@@ -30,8 +30,8 @@ related:
 tags:
   - work/project
   - dev/lang/csharp
-  - gamedev/unity
-  - gamedev/jam
+  - dev/gamedev/unity
+  - dev/gamedev/jam
   - media/3d
   - media/music
 ---

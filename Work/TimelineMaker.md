@@ -22,8 +22,8 @@ related:
   - "[[Morpheus]]"
 tags:
   - work/project
-  - gamedev/unity
-  - gamedev/tool
+  - dev/gamedev/unity
+  - dev/gamedev/tool
   - dev/lang/csharp
 ---
 # TimelineMaker

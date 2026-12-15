@@ -21,7 +21,7 @@ related:
 tags:
   - work/project
   - dev/lang/csharp
-  - gamedev
+  - dev/gamedev
 ---
 # Endless Shooter
 

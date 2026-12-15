@@ -17,8 +17,8 @@ related:
   - "[[PvZ Remake]]"
 tags:
   - work/project
-  - gamedev/unity
-  - gamedev/shader
+  - dev/gamedev/unity
+  - dev/gamedev/shader
   - open-source
 ---
 # Fill Shader

@@ -20,7 +20,7 @@ tags:
   - work/project
   - dev/lang/csharp
   - dev/lib
-  - gamedev/unity
+  - dev/gamedev/unity
 ---
 # NnUnityEasings
 

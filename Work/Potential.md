@@ -29,8 +29,8 @@ related:
   - "[[Metropolitan University]]"
 tags:
   - work/project
-  - gamedev/unity
-  - gamedev/shader
+  - dev/gamedev/unity
+  - dev/gamedev/shader
   - media/music
   - university/metropolitan
 ---

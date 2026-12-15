@@ -20,7 +20,7 @@ related:
   - "[[Discord Nordic Cascadia]]"
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - media/theme
   - open-source
 ---

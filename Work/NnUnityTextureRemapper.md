@@ -21,8 +21,8 @@ related:
 tags:
   - work/project
   - dev/lang/csharp
-  - gamedev/unity
-  - gamedev/tool
+  - dev/gamedev/unity
+  - dev/gamedev/tool
 ---
 # NnUnityTextureRemapper
 

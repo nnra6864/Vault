@@ -24,7 +24,7 @@ related:
   - "[[Blender]]"
 tags:
   - work/project
-  - gamedev/unity
+  - dev/gamedev/unity
   - media/3d
 ---
 # PvZ Remake

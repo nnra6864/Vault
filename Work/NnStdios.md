@@ -32,7 +32,7 @@ related:
   - "[[zeux]]"
 tags:
   - work/experience
-  - gamedev
+  - dev/gamedev
   - dev/web
   - dev/lang/ts
 ---

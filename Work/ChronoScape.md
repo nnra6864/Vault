@@ -32,7 +32,7 @@ tags:
   - work/project
   - dev/lang/csharp
   - dev/lang/hlsl
-  - gamedev/unity
+  - dev/gamedev/unity
   - media/music
 ---
 # ChronoScape
