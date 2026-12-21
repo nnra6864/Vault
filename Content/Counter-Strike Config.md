@@ -14,7 +14,10 @@ fps_max 100;
 fps_modem 100;
 cl_updaterate 100;
 cl_cmdrate 100;
-ex_interp 0;
+cl_nosmooth 1;
+cl_smoothtime 0;
+cl_vsmoothing 0;
+ex_interp 0.009;
 rate 100000;
 
 hud_fastswitch 1;
